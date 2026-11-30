@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Santo del día — Super Hanc Petram</title>
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;0,700;1,500&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<header class="encabezado">
+  <div class="contenedor">
+    <a class="logo" href="index.html"><img src="assets/shp-logo.png" alt="Super Hanc Petram — Difusión, FSSP en Guadalajara"></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menú</button>
+    <nav class="nav" id="nav">
+      <a href="ordo.html">Ordo</a>
+      <a href="index.html#biblioteca">Biblioteca</a>
+      <a href="lecturas.html">Lecturas</a>
+      <a href="liturgia.html">Liturgia</a>
+      <a href="videos.html">Videos</a>
+      <a href="noticias.html">Noticias</a>
+    </nav>
+  </div>
+</header>
+
+<main class="santo-main">
+  <div class="contenedor santo-grid">
+    <figure class="santo-img" id="img"></figure>
+    <article class="santo-art">
+      <p class="sobretitulo" id="fecha"></p>
+      <h1 id="titulo"></h1>
+      <div class="ordo-tags" id="tags"></div>
+      <div class="divisor" style="justify-content:flex-start"><span></span></div>
+      <p class="santo-fuente" id="fuente"></p>
+      <div class="santo-texto" id="texto"></div>
+      <div class="santo-acc">
+        <a class="boton" id="lnkOficio" href="ahora.html">Rezar el Oficio</a>
+        <a class="boton dorado" id="lnkOrdo" href="ordo.html">Ordo del día</a>
+      </div>
+      <div class="ordo-nav-dia" style="justify-content:flex-start;margin-top:26px">
+        <button class="chip" id="ant">← Día anterior</button>
+        <button class="chip" id="sig">Día siguiente →</button>
+      </div>
+    </article>
+  </div>
+</main>
+
+<footer class="pie">
+  <div class="contenedor">
+    <a class="logo" href="index.html"><img src="assets/shp-logo.png" alt="Super Hanc Petram"></a>
+    <div class="pie-enlaces"><a href="donar.html">Donar</a><a href="ordo.html">Ordo 2027</a><a href="ahora.html">Rezar ahora</a><span>Contacto: difusion@fssp.mx</span></div>
+    <div>© <span id="anio"></span> FSSP en Guadalajara · Departamento de Difusión</div>
+  </div>
+</footer>
+
+<script src="comun.js"></script>
+<script src="ordo-2027.js"></script>
+<script src="santos-2027.js"></script>
+<script src="santo-dia.js"></script>
+<script>
+(function () {
+  var esc = window.SHP_esc, O = window.SHP_ORDO;
+  var idx = {}; O.forEach(function (d, i) { idx[d.fecha] = i; });
+  function pintar() {
+    var f = (location.hash || "").slice(1); if (idx[f] === undefined) f = window.SHP_hoyOrdo();
+    var d = O[idx[f]], s = (window.SHP_SANTOS || {})[f], v = window.SHP_vistaSanto(d);
+    document.getElementById("fecha").textContent = v.fechaLarga;
+    document.getElementById("titulo").textContent = v.titulo;
+    document.getElementById("tags").innerHTML = '<span class="clase">' + d.clase + ' clase</span><span class="color-tag"><span class="c-punto c-' + d.color + '"></span>' + d.color + '</span>';
+    document.getElementById("img").innerHTML = window.SHP_imagenSanto(s);
+    document.getElementById("fuente").textContent = s ? (s.tipo === "vida" ? "Vida del santo, de las lecciones de Maitines del Breviario Romano" : "De las lecciones de Maitines del Breviario Romano") : "";
+    document.getElementById("texto").innerHTML = s ? "<p>" + esc(s.texto) + "</p>" : '<p class="ordo-nota">Este día no tiene lección histórica propia en el Breviario. Puedes rezar el Oficio del día o consultar el Ordo.</p>';
+    document.getElementById("lnkOficio").href = "oficio.html#" + f + "-laudes";
+    document.getElementById("lnkOrdo").href = "ordo.html#d" + f;
+    document.getElementById("ant").disabled = idx[f] === 0;
+    document.getElementById("sig").disabled = idx[f] === O.length - 1;
+    document.getElementById("ant").onclick = function () { location.hash = O[idx[f] - 1].fecha; };
+    document.getElementById("sig").onclick = function () { location.hash = O[idx[f] + 1].fecha; };
+    document.title = v.titulo + " — Santo del día · Super Hanc Petram";
+    window.scrollTo(0, 0);
+  }
+  window.addEventListener("hashchange", pintar);
+  pintar();
+})();
+</script>
+</body>
+</html>

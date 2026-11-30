@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Videoteca — Super Hanc Petram</title>
+<meta name="description" content="Videoteca de formación católica organizada por temas: liturgia, vida espiritual, doctrina, sermones, oración e historia de la Iglesia.">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;0,700;1,500&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<header class="encabezado">
+  <div class="contenedor">
+    <a class="logo" href="index.html"><img src="assets/shp-logo.png" alt="Super Hanc Petram — Difusión, FSSP en Guadalajara"></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menú</button>
+    <nav class="nav" id="nav">
+      <a href="ordo.html">Ordo</a>
+      <a href="index.html#biblioteca">Biblioteca</a>
+      <a href="lecturas.html">Lecturas</a>
+      <a href="liturgia.html">Liturgia</a>
+      <a href="videos.html" aria-current="page">Videos</a>
+      <a href="noticias.html">Noticias</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="portada portada-guia">
+    <img class="esquina si" src="assets/ornamento-esquina.png" alt="">
+    <img class="esquina sd" src="assets/ornamento-esquina.png" alt="">
+    <img class="esquina ii" src="assets/ornamento-esquina.png" alt="">
+    <img class="esquina id" src="assets/ornamento-esquina.png" alt="">
+    <div class="contenedor">
+      <p class="sobretitulo">Super Hanc Petram</p>
+      <h1>Videoteca</h1>
+      <p class="intro">Videos de formación organizados por tema: los de nuestro canal y una selección de otros canales que recomendamos.</p>
+      <form class="buscador" id="formBusqueda" role="search">
+        <label for="busqueda" class="oculto">Buscar videos</label>
+        <input id="busqueda" type="search" placeholder="Buscar un video…" autocomplete="off">
+        <button type="submit">Buscar</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="seccion recientes-canal" id="recientes" hidden>
+    <div class="contenedor">
+      <div class="seccion-titulo">
+        <div class="divisor"><span></span></div>
+        <h2>Recién publicados</h2>
+        <p id="recientesSub"></p>
+      </div>
+      <div class="videos-rejilla" id="recientesLista"></div>
+    </div>
+  </section>
+
+  <section class="seccion">
+    <div class="contenedor">
+      <div class="filtros">
+        <div class="grupo-filtro">
+          <div class="etiqueta">Tema</div>
+          <div class="chips" id="filtroTema"></div>
+        </div>
+        <div class="grupo-filtro">
+          <div class="etiqueta">Fuente</div>
+          <div class="chips" id="filtroFuente"></div>
+        </div>
+      </div>
+      <p class="resultado-info" id="resultadoInfo" aria-live="polite"></p>
+      <div id="secciones"></div>
+    </div>
+  </section>
+</main>
+
+<div class="reproductor" id="reproductor" hidden role="dialog" aria-modal="true" aria-labelledby="repTitulo">
+  <div class="rep-caja">
+    <button class="rep-cerrar" id="repCerrar" aria-label="Cerrar">×</button>
+    <div class="rep-video" id="repVideo"></div>
+    <div class="rep-info">
+      <h3 id="repTitulo"></h3>
+      <p id="repFuente"></p>
+      <a id="repYoutube" class="abrir" href="#" target="_blank" rel="noopener">Ver en YouTube →</a>
+    </div>
+  </div>
+</div>
+
+<footer class="pie">
+  <div class="contenedor">
+    <a class="logo" href="index.html"><img src="assets/shp-logo.png" alt="Super Hanc Petram"></a>
+    <div class="pie-enlaces"><a href="donar.html">Donar</a>
+      <a href="lecturas.html">Lecturas</a>
+      <a href="liturgia.html">Liturgia</a>
+      <a href="ordo.html">Ordo 2027</a>
+      <a href="index.html#biblioteca">Biblioteca</a>
+      <a href="noticias.html">Noticias</a>
+      <a href="guia-misa.html">Guía de la Misa</a>
+      <a href="https://misaenlatin.mx">misaenlatin.mx</a>
+      <span>Contacto: difusion@fssp.mx</span>
+    </div>
+    <div>© <span id="anio"></span> FSSP en Guadalajara · Departamento de Difusión</div>
+  </div>
+</footer>
+
+<script src="comun.js"></script>
+<script src="videos.js"></script>
+<script>
+(function () {
+  var esc = window.SHP_esc;
+  var CFG = window.SHP_VIDEOS_CONFIG || {};
+  var PROPIO = (CFG.canalPropio && CFG.canalPropio.nombre) || "Nuestro canal";
+  var TEMAS = window.SHP_TEMAS || [];
+  var estado = { tema: "todos", fuente: "todas", texto: "" };
+
+  function idDe(v) {
+    var s = String(v || "").trim();
+    if (/^[\w-]{11}$/.test(s)) return s;
+    var m = s.match(/(?:v=|youtu\.be\/|embed\/|shorts\/|live\/)([\w-]{11})/);
+    return m ? m[1] : "";
+  }
+  function sinAcentos(s) { return String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase(); }
+  function nombreFuente(v) { return v.fuente === "propio" ? PROPIO : (v.fuente || "Otro canal"); }
+
+  var videos = (window.SHP_VIDEOS || []).map(function (v) {
+    var c = Object.assign({}, v); c.id = idDe(v.youtube); return c;
+  }).sort(function (a, b) { return (b.fecha || "").localeCompare(a.fecha || ""); });
+
+  function tarjeta(v) {
+    var mini = v.id ? '<img src="https://i.ytimg.com/vi/' + v.id + '/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()">' : "";
+    return '<button class="video" data-id="' + esc(v.id) + '" data-titulo="' + esc(v.titulo) + '" data-fuente="' + esc(nombreFuente(v)) + '"' + (v.id ? "" : " disabled") + '>' +
+      '<span class="miniatura">' + mini +
+        '<span class="sello" aria-hidden="true"></span>' +
+        '<span class="play" aria-hidden="true">' + (v.id ? "▶" : "Pendiente") + '</span>' +
+      '</span>' +
+      '<span class="video-info">' +
+        '<span class="meta">' +
+          '<span class="insignia ' + (v.fuente === "propio" ? "propio" : "formato") + '">' + esc(nombreFuente(v)) + '</span>' +
+          (v.ejemplo ? '<span class="insignia ejemplo">Ejemplo</span>' : "") +
+        '</span>' +
+        '<span class="video-titulo">' + esc(v.titulo) + '</span>' +
+        (v.descripcion ? '<span class="video-desc">' + esc(v.descripcion) + '</span>' : "") +
+      '</span>' +
+    '</button>';
+  }
+
+  function chips(cont, opciones, clave) {
+    var el = document.getElementById(cont);
+    el.innerHTML = opciones.map(function (o) {
+      return '<button class="chip" data-v="' + esc(o[0]) + '" aria-pressed="' + (estado[clave] === o[0]) + '">' + esc(o[1]) + '</button>';
+    }).join("");
+    Array.prototype.forEach.call(el.querySelectorAll(".chip"), function (c) {
+      c.addEventListener("click", function () { estado[clave] = c.getAttribute("data-v"); pintarFiltros(); pintar(); });
+    });
+  }
+  function pintarFiltros() {
+    chips("filtroTema", [["todos", "Todos"]].concat(TEMAS.map(function (t) { return [t.id, t.nombre]; })), "tema");
+    chips("filtroFuente", [["todas", "Todas"], ["propio", PROPIO], ["otros", "Otros canales"]], "fuente");
+  }
+
+  function pintar() {
+    var q = sinAcentos(estado.texto.trim());
+    var lista = videos.filter(function (v) {
+      if (estado.tema !== "todos" && v.tema !== estado.tema) return false;
+      if (estado.fuente === "propio" && v.fuente !== "propio") return false;
+      if (estado.fuente === "otros" && v.fuente === "propio") return false;
+      if (q) {
+        var t = (TEMAS.filter(function (x) { return x.id === v.tema; })[0] || {}).nombre;
+        var campo = sinAcentos([v.titulo, v.descripcion, nombreFuente(v), t].join(" "));
+        return q.split(/\s+/).every(function (p) { return campo.indexOf(p) !== -1; });
+      }
+      return true;
+    });
+    document.getElementById("resultadoInfo").textContent = lista.length + (lista.length === 1 ? " video" : " videos");
+    var html = TEMAS.map(function (t) {
+      var vs = lista.filter(function (v) { return v.tema === t.id; });
+      if (!vs.length) return "";
+      return '<div class="tema-bloque">' +
+        '<div class="tema-cab"><h2>' + esc(t.nombre) + '</h2><p>' + esc(t.texto) + '</p></div>' +
+        '<div class="videos-rejilla">' + vs.map(tarjeta).join("") + '</div></div>';
+    }).join("");
+    document.getElementById("secciones").innerHTML = html || '<div class="vacio">No hay videos con esos criterios todavía.</div>';
+    enlazar(document.getElementById("secciones"));
+  }
+
+  var rep = document.getElementById("reproductor");
+  function abrir(id, titulo, fuente) {
+    document.getElementById("repVideo").innerHTML =
+      '<iframe src="https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0" title="' + esc(titulo) + '" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
+    document.getElementById("repTitulo").textContent = titulo;
+    document.getElementById("repFuente").textContent = fuente;
+    document.getElementById("repYoutube").href = "https://www.youtube.com/watch?v=" + id;
+    rep.hidden = false; document.body.style.overflow = "hidden";
+    document.getElementById("repCerrar").focus();
+  }
+  function cerrar() { rep.hidden = true; document.getElementById("repVideo").innerHTML = ""; document.body.style.overflow = ""; }
+  document.getElementById("repCerrar").addEventListener("click", cerrar);
+  rep.addEventListener("click", function (e) { if (e.target === rep) cerrar(); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !rep.hidden) cerrar(); });
+  function enlazar(raiz) {
+    Array.prototype.forEach.call(raiz.querySelectorAll(".video:not([disabled])"), function (b) {
+      b.addEventListener("click", function () { abrir(b.getAttribute("data-id"), b.getAttribute("data-titulo"), b.getAttribute("data-fuente")); });
+    });
+  }
+
+  document.getElementById("formBusqueda").addEventListener("submit", function (e) { e.preventDefault(); estado.texto = document.getElementById("busqueda").value; pintar(); });
+  document.getElementById("busqueda").addEventListener("input", function () { estado.texto = this.value; pintar(); });
+
+  // Últimos videos del canal propio (opcional; requiere canalId y youtubeApiKey en videos.js)
+  if (CFG.canalId && CFG.youtubeApiKey && window.fetch) {
+    var lista = "UU" + CFG.canalId.slice(2);
+    fetch("https://www.googleapis.com/youtube/v3/playlistItems?part=snippet&maxResults=" + (CFG.cuantosRecientes || 8) +
+          "&playlistId=" + encodeURIComponent(lista) + "&key=" + encodeURIComponent(CFG.youtubeApiKey))
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) {
+        if (!d || !d.items || !d.items.length) return;
+        var vs = d.items.map(function (it) {
+          return { id: it.snippet.resourceId.videoId, titulo: it.snippet.title, fuente: "propio" };
+        });
+        document.getElementById("recientesSub").textContent = "Lo más reciente de " + PROPIO + ".";
+        var cont = document.getElementById("recientesLista");
+        cont.innerHTML = vs.map(tarjeta).join("");
+        enlazar(cont);
+        document.getElementById("recientes").hidden = false;
+      })
+      .catch(function () {});
+  }
+
+  pintarFiltros(); pintar();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Super Hanc Petram — Biblioteca de formación católica</title>
+<meta name="description" content="Super Hanc Petram: biblioteca de formación en la vida espiritual, intelectual, la liturgia y la oración, bajo la Sagrada Tradición de la Iglesia Romana. Un proyecto de Difusión de la FSSP en Guadalajara.">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;0,700;1,500&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<header class="encabezado">
+  <div class="contenedor">
+    <a class="logo" href="#inicio"><img src="assets/shp-logo.png" alt="Super Hanc Petram — Difusión, FSSP en Guadalajara"></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menú</button>
+    <nav class="nav" id="nav">
+      <a href="ordo.html">Ordo</a>
+      <a href="#biblioteca">Biblioteca</a>
+      <a href="lecturas.html">Lecturas</a>
+      <a href="liturgia.html">Liturgia</a>
+      <a href="videos.html">Videos</a>
+      <a href="noticias.html">Noticias</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hoy" id="hoy" hidden>
+  <div class="contenedor hoy-grid">
+    <a class="hoy-img" id="hoyImg" href="santo.html"></a>
+    <div class="hoy-txt">
+      <p class="hoy-fecha"><span class="c-punto" id="hoyColor"></span><span id="hoyFecha"></span> · <span id="hoyClase"></span></p>
+      <h2><a id="hoyTitulo" href="santo.html"></a></h2>
+      <p class="hoy-extracto" id="hoyExtracto"></p>
+    </div>
+    <div class="hoy-acc">
+      <a class="boton dorado" href="ahora.html">Rezar ahora</a>
+      <a class="hoy-link" id="hoyMas" href="santo.html">Leer la vida →</a>
+      <a class="hoy-link" id="hoyOrdo" href="ordo.html">Ordo del día →</a>
+      <a class="hoy-link" href="donar.html">Sostén este apostolado →</a>
+    </div>
+  </div>
+</section>
+
+<main id="inicio">
+  <section class="portada">
+    <img class="esquina si" src="assets/ornamento-esquina.png" alt="">
+    <img class="esquina sd" src="assets/ornamento-esquina.png" alt="">
+    <img class="esquina ii" src="assets/ornamento-esquina.png" alt="">
+    <img class="esquina id" src="assets/ornamento-esquina.png" alt="">
+    <div class="contenedor">
+      <p class="sobretitulo">Biblioteca de formación</p>
+      <h1>Super Hanc Petram</h1>
+      <p class="lema">«Tu es Petrus, et super hanc petram ædificabo Ecclesiam meam.»</p>
+      <p class="lema-cita">SAN MATEO 16, 18</p>
+      <p class="intro">Recursos para crecer en la vida espiritual e intelectual, conocer la liturgia y aprender a orar, desde la Sagrada Tradición de la Iglesia Romana.</p>
+      <form class="buscador" id="formBusqueda" role="search">
+        <label for="busqueda" class="oculto">Buscar en la biblioteca</label>
+        <input id="busqueda" type="search" placeholder="Buscar por título, autor o tema…" autocomplete="off">
+        <button type="submit">Buscar</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="seccion banner-guia">
+    <div class="contenedor">
+      <img src="assets/shp-sello.png" alt="">
+      <div>
+        <p class="sobretitulo" style="margin-bottom:6px">Para comenzar</p>
+        <h2>Guía de la Santa Misa Tradicional</h2>
+        <p>Cada parte de la Misa explicada paso a paso: qué sucede en el altar, qué significa y qué hacen los fieles.</p>
+      </div>
+      <a class="boton" href="guia-misa.html">Leer la guía</a>
+    </div>
+  </section>
+
+  <section class="seccion" id="areas">
+    <div class="contenedor">
+      <div class="seccion-titulo">
+        <div class="divisor"><span></span></div>
+        <h2>Cuatro caminos de formación</h2>
+        <p>Elige un área para ver sus recursos.</p>
+      </div>
+      <div class="areas" id="areasLista"></div>
+    </div>
+  </section>
+
+  <section class="seccion recomendados" id="recomendados">
+    <div class="contenedor">
+      <div class="seccion-titulo">
+        <div class="divisor"><span></span></div>
+        <h2>Recomendados</h2>
+        <p>Para comenzar: una selección del equipo de Super Hanc Petram.</p>
+      </div>
+      <div class="destacados" id="destacados"></div>
+    </div>
+  </section>
+
+  <section class="seccion" id="biblioteca">
+    <div class="contenedor">
+      <div class="seccion-titulo">
+        <div class="divisor"><span></span></div>
+        <h2>Biblioteca</h2>
+        <p>Libros, guías, artículos, videos y audios, ordenados del más reciente al más antiguo.</p>
+      </div>
+      <div class="filtros">
+        <div class="grupo-filtro">
+          <div class="etiqueta">Área</div>
+          <div class="chips" id="filtroArea"></div>
+        </div>
+        <div class="grupo-filtro">
+          <div class="etiqueta">Formato</div>
+          <div class="chips" id="filtroFormato"></div>
+        </div>
+      </div>
+      <p class="resultado-info" id="resultadoInfo" aria-live="polite"></p>
+      <div class="rejilla" id="rejilla"></div>
+    </div>
+  </section>
+
+  <section class="seccion" id="noticias" style="background:var(--fondo)">
+    <div class="contenedor">
+      <div class="seccion-titulo">
+        <div class="divisor"><span></span></div>
+        <h2>Noticias</h2>
+        <p>Novedades de la biblioteca, avisos y actividades de formación.</p>
+      </div>
+      <div class="noticias-rejilla" id="ultimasNoticias"></div>
+      <div class="ver-todas"><a class="boton" href="noticias.html">Todas las noticias</a>
+        <a class="boton dorado" href="videos.html">Ir a la videoteca</a>
+        <a class="boton" href="ordo.html">Ordo 2027</a>
+        <a class="boton dorado" href="liturgia.html">Recursos litúrgicos</a>
+        <a class="boton" href="lecturas.html">Lecturas recomendadas</a></div>
+    </div>
+  </section>
+
+  <section class="seccion acerca" id="acerca">
+    <img class="esquina si" src="assets/ornamento-esquina.png" alt="">
+    <img class="esquina id" src="assets/ornamento-esquina.png" alt="">
+    <div class="contenedor">
+      <div>
+        <h2>Acerca de</h2>
+        <p><strong>Super Hanc Petram</strong> es una plataforma de formación en la vida espiritual, intelectual, la liturgia y la oración; todo bajo la perspectiva de la Sagrada Tradición de la Iglesia Romana.</p>
+        <p>Es un proyecto del Departamento de Difusión de la Fraternidad Sacerdotal San Pedro en Guadalajara, que ofrece la Sagrada Liturgia y los sacramentos en toda su solemnidad tradicional, según los libros litúrgicos latinos de 1962.</p>
+        <p>Conoce nuestros horarios de Misa y apostolados en <a href="https://misaenlatin.mx">misaenlatin.mx</a>.</p>
+      </div>
+      <div class="firma-fssp">
+        <img src="assets/fssp-escudo.png" alt="Escudo de la Fraternidad Sacerdotal San Pedro en Guadalajara">
+        <p>FSSP EN GUADALAJARA</p>
+        <small>Fraternidad Sacerdotal San Pedro</small>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="pie">
+  <div class="contenedor">
+    <a class="logo" href="#inicio"><img src="assets/shp-logo.png" alt="Super Hanc Petram"></a>
+    <div class="pie-enlaces"><a href="donar.html">Donar</a>
+      <a href="lecturas.html">Lecturas</a>
+      <a href="liturgia.html">Liturgia</a>
+      <a href="ordo.html">Ordo 2027</a>
+      <a href="#biblioteca">Biblioteca</a>
+      <a href="videos.html">Videos</a>
+      <a href="noticias.html">Noticias</a>
+      <a href="guia-misa.html">Guía de la Misa</a>
+      <a href="https://misaenlatin.mx">misaenlatin.mx</a>
+      <span>Contacto: difusion@fssp.mx</span>
+    </div>
+    <div>© <span id="anio"></span> FSSP en Guadalajara · Departamento de Difusión</div>
+  </div>
+</footer>
+
+<script src="comun.js"></script>
+<script src="recursos.js"></script>
+<script src="noticias.js"></script>
+<script src="oficio-config.js"></script>
+<script src="ordo-2027.js"></script>
+<script src="santos-2027.js"></script>
+<script src="santo-dia.js"></script>
+<script>
+(function () {
+  var O = window.SHP_ORDO || []; if (!O.length) return;
+  var f = window.SHP_hoyOrdo(), d = O.filter(function (x) { return x.fecha === f; })[0];
+  var s = (window.SHP_SANTOS || {})[f], v = window.SHP_vistaSanto(d);
+  document.getElementById("hoyColor").className = "c-punto c-" + d.color;
+  document.getElementById("hoyFecha").textContent = v.fechaLarga;
+  document.getElementById("hoyClase").textContent = d.clase + " clase";
+  document.getElementById("hoyTitulo").textContent = v.titulo;
+  var ex = s ? s.texto : (d.conm ? "Conmemoración: " + d.conm : "");
+  document.getElementById("hoyExtracto").textContent = ex.length > 230 ? ex.slice(0, 230).replace(/\s+\S*$/, "") + "…" : ex;
+  document.getElementById("hoyImg").innerHTML = window.SHP_imagenSanto(s);
+  ["hoyImg", "hoyTitulo", "hoyMas"].forEach(function (id) { document.getElementById(id).href = "santo.html#" + f; });
+  document.getElementById("hoyMas").textContent = s && s.tipo === "vida" ? "Leer la vida →" : "Leer más →";
+  document.getElementById("hoyOrdo").href = "ordo.html#d" + f;
+  document.getElementById("hoy").hidden = false;
+})();
+</script>
+<script src="app.js"></script>
+</body>
+</html>

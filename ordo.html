@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ordo Litúrgico 2027 — Super Hanc Petram</title>
+<meta name="description" content="Ordo litúrgico 2027 según las rúbricas de 1962, con las fiestas de la FSSP, la Arquidiócesis de Guadalajara y el Templo de Nuestra Señora del Pilar.">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;0,700;1,500&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<header class="encabezado">
+  <div class="contenedor">
+    <a class="logo" href="index.html"><img src="assets/shp-logo.png" alt="Super Hanc Petram — Difusión, FSSP en Guadalajara"></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menú</button>
+    <nav class="nav" id="nav">
+      <a href="ordo.html" aria-current="page">Ordo</a>
+      <a href="index.html#biblioteca">Biblioteca</a>
+      <a href="lecturas.html">Lecturas</a>
+      <a href="liturgia.html">Liturgia</a>
+      <a href="videos.html">Videos</a>
+      <a href="noticias.html">Noticias</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="portada portada-guia">
+    <img class="esquina si" src="assets/ornamento-esquina.png" alt="">
+    <img class="esquina sd" src="assets/ornamento-esquina.png" alt="">
+    <div class="contenedor">
+      <p class="sobretitulo">Rito Romano Tradicional · Rúbricas de 1962</p>
+      <h1>Ordo Litúrgico 2027</h1>
+      <p class="intro">El Oficio y la Misa de cada día, con las fiestas particulares de la Fraternidad Sacerdotal San Pedro, de la Arquidiócesis de Guadalajara y del Templo de Nuestra Señora del Pilar.</p>
+    </div>
+  </section>
+
+  <section class="ordo-dia-sec">
+    <div class="contenedor">
+      <div class="ordo-aviso" id="aviso" hidden></div>
+      <div class="ordo-nav-dia">
+        <button class="chip" id="diaAnt" aria-label="Día anterior">← Anterior</button>
+        <button class="chip" id="diaHoy">Hoy</button>
+        <button class="chip" id="diaSig" aria-label="Día siguiente">Siguiente →</button>
+        <a class="chip" href="ahora.html" style="text-decoration:none;background:var(--dorado);color:#fff;border-color:var(--dorado)">Rezar ahora</a>
+      </div>
+      <article class="ordo-dia" id="dia" aria-live="polite"></article>
+    </div>
+  </section>
+
+  <section class="seccion ordo-cal-sec">
+    <div class="contenedor">
+      <div class="ordo-cal-cab">
+        <button class="chip" id="mesAnt" aria-label="Mes anterior">←</button>
+        <h2 id="mesTitulo"></h2>
+        <button class="chip" id="mesSig" aria-label="Mes siguiente">→</button>
+      </div>
+      <div class="ordo-busca">
+        <label for="buscaOrdo" class="oculto">Buscar en el Ordo</label>
+        <input id="buscaOrdo" type="search" placeholder="Buscar un santo o fiesta en 2027…" autocomplete="off">
+        <div id="resultados" class="ordo-resultados" hidden></div>
+      </div>
+      <div class="ordo-semana" aria-hidden="true"><span>Lun</span><span>Mar</span><span>Mié</span><span>Jue</span><span>Vie</span><span>Sáb</span><span>Dom</span></div>
+      <div class="ordo-mes" id="mes"></div>
+
+      <div class="ordo-leyenda">
+        <div><strong>Colores:</strong>
+          <span class="c-punto c-blanco"></span>Blanco <span class="c-punto c-rojo"></span>Rojo <span class="c-punto c-verde"></span>Verde
+          <span class="c-punto c-morado"></span>Morado <span class="c-punto c-rosa"></span>Rosa <span class="c-punto c-negro"></span>Negro</div>
+        <div><strong>Precepto:</strong> domingos y fiestas de precepto en México (1 de enero, 15 de agosto, 1 de noviembre, 8 y 25 de diciembre). <strong>Ayuno y abstinencia:</strong> se indican según la ley de 1962 y la penitencia según la ley actual.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion banner-guia">
+    <div class="contenedor">
+      <img src="assets/shp-sello.png" alt="">
+      <div>
+        <h2>Llévalo contigo</h2>
+        <p>Suscríbete al Ordo en Google Calendar, Apple Calendar u Outlook, o descarga la edición completa en PDF.</p>
+      </div>
+      <div class="ordo-descargas">
+        <a class="boton" id="enlaceIcs" href="ordo-2027.ics">Añadir a mi calendario</a>
+        <a class="boton dorado" href="assets/Ordo_2027_FSSP_Guadalajara_ElPilar.pdf">Descargar PDF</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="pie">
+  <div class="contenedor">
+    <a class="logo" href="index.html"><img src="assets/shp-logo.png" alt="Super Hanc Petram"></a>
+    <div class="pie-enlaces"><a href="donar.html">Donar</a>
+      <a href="lecturas.html">Lecturas</a>
+      <a href="liturgia.html">Liturgia</a>
+      <a href="index.html#biblioteca">Biblioteca</a>
+      <a href="videos.html">Videos</a>
+      <a href="noticias.html">Noticias</a>
+      <a href="guia-misa.html">Guía de la Misa</a>
+      <a href="https://misaenlatin.mx">misaenlatin.mx</a>
+      <span>Contacto: difusion@fssp.mx</span>
+    </div>
+    <div>© <span id="anio"></span> FSSP en Guadalajara · Departamento de Difusión</div>
+  </div>
+</footer>
+
+<script src="comun.js"></script>
+<script src="ordo-2027.js"></script>
+<script src="oficio-config.js"></script>
+<script>
+(function () {
+  var esc = window.SHP_esc;
+  var ORDO = window.SHP_ORDO || [];
+  var porFecha = {}; ORDO.forEach(function (d, i) { d.i = i; porFecha[d.fecha] = d; });
+  var MESES = ["Enero","Febrero","Marzo","Abril","Mayo","Junio","Julio","Agosto","Septiembre","Octubre","Noviembre","Diciembre"];
+  var MARCAS = { "PRECEPTO": "Precepto", "AYUNO": "Ayuno", "ABS. COMPLETA": "Abstinencia completa", "ABS. PARCIAL": "Abstinencia parcial", "PENITENCIA": "Penitencia" };
+  var GUERANGER = "https://lyp.network/calendar/";
+
+  function rico(t) { return esc(t).replace(/\*([^*]+)\*/g, "<em>$1</em>"); }
+  function hoyISO() {
+    var n = new Date(); return n.getFullYear() + "-" + String(n.getMonth() + 1).padStart(2, "0") + "-" + String(n.getDate()).padStart(2, "0");
+  }
+  function titulo(d) { return d.opciones.length ? d.opciones.map(function (o) { return o.titulo.split(",")[0]; }).join(" / ") : d.titulo; }
+  var primera = ORDO[0].fecha, ultima = ORDO[ORDO.length - 1].fecha;
+
+  var sel, mesVista;
+
+  function bloque(o) {
+    return (o.conm ? '<p><span class="rub">Conmemoraciones.</span> ' + rico(o.conm) + '</p>' : "") +
+      (o.misa ? '<p><span class="rub">Misa.</span> ' + rico(o.misa) + '</p>' : "") +
+      (o.oficio ? '<p><span class="rub">Oficio.</span> ' + rico(o.oficio) + '</p>' : "") +
+      (o.notas || []).map(function (n) { return '<p class="ordo-nota">' + rico(n) + '</p>'; }).join("");
+  }
+  function etiquetas(o) {
+    return (o.clase ? '<span class="clase">' + o.clase + ' clase</span>' : "") +
+      (o.color ? '<span class="color-tag"><span class="c-punto c-' + o.color + '"></span>' + o.color.charAt(0).toUpperCase() + o.color.slice(1) + '</span>' : "") +
+      (o.marcas || []).map(function (m) { return '<span class="marca' + (m === "PRECEPTO" ? " precepto" : "") + '">' + (MARCAS[m] || m) + '</span>'; }).join("");
+  }
+
+  function horasHtml(f) {
+    var H = (window.SHP_OFICIO || {}).horas || [];
+    function a(h) { return '<a href="oficio.html#' + f + '-' + h.id + '">' + h.nombre + '</a>'; }
+    return '<div class="ordo-horas"><span class="etiq">Oficio Divino</span>' +
+      '<div class="grandes">' + H.filter(function (h) { return h.principal; }).map(a).join("") + '</div>' +
+      '<div class="chicas">' + H.filter(function (h) { return !h.principal; }).map(a).join("") + '</div></div>';
+  }
+
+  function pintarDia() {
+    var d = porFecha[sel];
+    var f = new Date(sel + "T12:00:00");
+    var html =
+      '<div class="ordo-fecha borde-' + d.color + '">' +
+        '<span class="num">' + f.getDate() + '</span>' +
+        '<span class="mesdia">' + d.dia + '<br>' + MESES[f.getMonth()] + ' ' + f.getFullYear() + '</span>' +
+      '</div>' +
+      '<div class="ordo-cuerpo">' +
+        '<div class="ordo-tags">' + etiquetas(d) + '</div>' +
+        '<h2>' + rico(d.titulo) + '</h2>' + bloque(d) +
+        d.opciones.map(function (o) {
+          return '<div class="ordo-opcion"><div class="opcion-cab">' + esc(o.encabezado) + '</div>' +
+            '<h3>' + rico(o.titulo) + '</h3><div class="ordo-tags">' + etiquetas(o) + '</div>' + bloque(o) + '</div>';
+        }).join("") +
+        horasHtml(sel) +
+        '<div class="ordo-gueranger"><span class="sobretitulo">Para meditar</span>' +
+          '<p>Comentario de Dom Prosper Guéranger, <em>El año litúrgico</em>. ' +
+          '<a href="' + GUERANGER + sel.slice(0, 4) + "/" + sel.slice(5, 7) + '/" target="_blank" rel="noopener">Leer en The Liturgical Year Project (en inglés) →</a></p>' +
+        '</div>' +
+      '</div>';
+    document.getElementById("dia").innerHTML = html;
+    document.getElementById("diaAnt").disabled = d.i === 0;
+    document.getElementById("diaSig").disabled = d.i === ORDO.length - 1;
+    document.title = titulo(d).replace(/\*/g, "") + " · Ordo 2027 — Super Hanc Petram";
+  }
+
+  function pintarMes() {
+    var y = +mesVista.slice(0, 4), m = +mesVista.slice(5, 7);
+    document.getElementById("mesTitulo").textContent = MESES[m - 1] + " de " + y;
+    var primero = new Date(y, m - 1, 1), dias = new Date(y, m, 0).getDate();
+    var vacio = (primero.getDay() + 6) % 7, h = "";
+    for (var k = 0; k < vacio; k++) h += '<span class="celda vacia"></span>';
+    for (var n = 1; n <= dias; n++) {
+      var f = y + "-" + String(m).padStart(2, "0") + "-" + String(n).padStart(2, "0"), d = porFecha[f];
+      if (!d) { h += '<span class="celda vacia"></span>'; continue; }
+      h += '<button class="celda' + (f === sel ? " activa" : "") + (f === hoyISO() ? " hoy" : "") + (d.marcas.indexOf("PRECEPTO") > -1 ? " precepto" : "") + '" data-f="' + f + '">' +
+        '<span class="celda-num"><span class="c-punto c-' + d.color + '"></span>' + n + '<span class="celda-clase">' + d.clase + '</span></span>' +
+        '<span class="celda-tit">' + esc(titulo(d).replace(/\*/g, "")) + '</span></button>';
+    }
+    var cont = document.getElementById("mes"); cont.innerHTML = h;
+    Array.prototype.forEach.call(cont.querySelectorAll("button.celda"), function (b) {
+      b.addEventListener("click", function () { ir(b.getAttribute("data-f"), true); });
+    });
+    document.getElementById("mesAnt").disabled = mesVista <= primera.slice(0, 7);
+    document.getElementById("mesSig").disabled = mesVista >= ultima.slice(0, 7);
+  }
+
+  function ir(f, desplazar) {
+    if (!porFecha[f]) return;
+    sel = f; mesVista = f.slice(0, 7);
+    pintarDia(); pintarMes();
+    try { history.replaceState(null, "", "#d" + f); } catch (e) { location.hash = "d" + f; }
+    if (desplazar) document.querySelector(".ordo-dia-sec").scrollIntoView({ behavior: "smooth" });
+  }
+  function mover(delta) {
+    var y = +mesVista.slice(0, 4), m = +mesVista.slice(5, 7) - 1 + delta;
+    var d = new Date(y, m, 1); mesVista = d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0"); pintarMes();
+  }
+
+  document.getElementById("diaAnt").addEventListener("click", function () { ir(ORDO[porFecha[sel].i - 1].fecha); });
+  document.getElementById("diaSig").addEventListener("click", function () { ir(ORDO[porFecha[sel].i + 1].fecha); });
+  document.getElementById("diaHoy").addEventListener("click", function () { ir(inicial()); });
+  document.getElementById("mesAnt").addEventListener("click", function () { mover(-1); });
+  document.getElementById("mesSig").addEventListener("click", function () { mover(1); });
+  document.addEventListener("keydown", function (e) {
+    if (e.target.tagName === "INPUT") return;
+    if (e.key === "ArrowLeft" && porFecha[sel].i > 0) ir(ORDO[porFecha[sel].i - 1].fecha);
+    if (e.key === "ArrowRight" && porFecha[sel].i < ORDO.length - 1) ir(ORDO[porFecha[sel].i + 1].fecha);
+  });
+
+  // Búsqueda
+  function sinAcentos(s) { return String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase(); }
+  var busca = document.getElementById("buscaOrdo"), res = document.getElementById("resultados");
+  busca.addEventListener("input", function () {
+    var q = sinAcentos(busca.value.trim());
+    if (q.length < 3) { res.hidden = true; return; }
+    var hits = ORDO.filter(function (d) {
+      return sinAcentos([d.titulo, d.conm, d.notas.join(" "), d.opciones.map(function (o) { return o.titulo; }).join(" ")].join(" ")).indexOf(q) > -1;
+    }).slice(0, 12);
+    res.innerHTML = hits.length ? hits.map(function (d) {
+      var f = new Date(d.fecha + "T12:00:00");
+      return '<button data-f="' + d.fecha + '"><span class="c-punto c-' + d.color + '"></span><strong>' + f.getDate() + " " + MESES[f.getMonth()].toLowerCase() + '</strong> · ' + esc(titulo(d).replace(/\*/g, "")) + '</button>';
+    }).join("") : '<p>Sin resultados.</p>';
+    res.hidden = false;
+    Array.prototype.forEach.call(res.querySelectorAll("button"), function (b) {
+      b.addEventListener("click", function () { res.hidden = true; busca.value = ""; ir(b.getAttribute("data-f"), true); });
+    });
+  });
+
+  // Suscripción: en el sitio publicado, webcal:// abre la app de calendario
+  if (/^https?:$/.test(location.protocol) && !/claude/.test(location.hostname)) {
+    var a = document.getElementById("enlaceIcs");
+    a.href = "webcal://" + location.host + location.pathname.replace(/[^\/]*$/, "") + "ordo-2027.ics";
+  }
+
+  function inicial() {
+    var h = hoyISO();
+    if (porFecha[h]) return h;
+    return h < primera ? primera : ultima;
+  }
+  var hoy = hoyISO();
+  if (!porFecha[hoy]) {
+    var av = document.getElementById("aviso");
+    av.textContent = hoy < primera ? "El Ordo 2027 comienza el 1 de enero. Mientras tanto, puedes consultar cualquier día del año." : "Este Ordo corresponde al año 2027.";
+    av.hidden = false;
+  }
+  var h0 = (location.hash || "").replace("#d", "");
+  ir(porFecha[h0] ? h0 : inicial());
+  window.addEventListener("hashchange", function () { var f = location.hash.replace("#d", ""); if (porFecha[f] && f !== sel) ir(f); });
+})();
+</script>
+</body>
+</html>

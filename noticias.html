@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Noticias — Super Hanc Petram</title>
+<meta name="description" content="Noticias y avisos de Super Hanc Petram, biblioteca de formación de la FSSP en Guadalajara.">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;0,700;1,500&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<header class="encabezado">
+  <div class="contenedor">
+    <a class="logo" href="index.html"><img src="assets/shp-logo.png" alt="Super Hanc Petram — Difusión, FSSP en Guadalajara"></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menú</button>
+    <nav class="nav" id="nav">
+      <a href="ordo.html">Ordo</a>
+      <a href="index.html#biblioteca">Biblioteca</a>
+      <a href="lecturas.html">Lecturas</a>
+      <a href="liturgia.html">Liturgia</a>
+      <a href="videos.html">Videos</a>
+      <a href="noticias.html" aria-current="page">Noticias</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- Lista de noticias -->
+  <div id="vistaLista">
+    <section class="portada portada-guia">
+      <img class="esquina si" src="assets/ornamento-esquina.png" alt="">
+      <img class="esquina sd" src="assets/ornamento-esquina.png" alt="">
+      <div class="contenedor">
+        <p class="sobretitulo">Super Hanc Petram</p>
+        <h1>Noticias</h1>
+        <p class="intro">Novedades de la biblioteca, avisos y actividades de formación.</p>
+      </div>
+    </section>
+    <section class="seccion">
+      <div class="contenedor">
+        <div class="noticias-rejilla" id="todasNoticias"></div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Una noticia -->
+  <article class="articulo" id="vistaArticulo" hidden>
+    <a class="volver" href="noticias.html#">← Todas las noticias</a>
+    <h1 id="artTitulo"></h1>
+    <div class="meta" id="artMeta"></div>
+    <div class="divisor" style="justify-content:flex-start"><span></span></div>
+    <div class="cuerpo" id="artCuerpo"></div>
+    <p id="artEnlace"></p>
+  </article>
+</main>
+
+<footer class="pie">
+  <div class="contenedor">
+    <a class="logo" href="index.html"><img src="assets/shp-logo.png" alt="Super Hanc Petram"></a>
+    <div class="pie-enlaces"><a href="donar.html">Donar</a>
+      <a href="lecturas.html">Lecturas</a>
+      <a href="liturgia.html">Liturgia</a>
+      <a href="ordo.html">Ordo 2027</a>
+      <a href="index.html#biblioteca">Biblioteca</a>
+      <a href="videos.html">Videos</a>
+      <a href="guia-misa.html">Guía de la Misa</a>
+      <a href="https://misaenlatin.mx">misaenlatin.mx</a>
+      <span>Contacto: difusion@fssp.mx</span>
+    </div>
+    <div>© <span id="anio"></span> FSSP en Guadalajara · Departamento de Difusión</div>
+  </div>
+</footer>
+
+<script src="comun.js"></script>
+<script src="noticias.js"></script>
+<script>
+(function () {
+  var esc = window.SHP_esc;
+  var noticias = (window.SHP_NOTICIAS || []).slice().sort(function (a, b) { return (b.fecha || "").localeCompare(a.fecha || ""); });
+
+  document.getElementById("todasNoticias").innerHTML = noticias.length
+    ? noticias.map(window.SHP_tarjetaNoticia).join("")
+    : '<div class="vacio">Pronto publicaremos las primeras noticias.</div>';
+
+  function mostrar() {
+    var id = decodeURIComponent((location.hash || "").slice(1));
+    var n = noticias.filter(function (x) { return x.id === id; })[0];
+    document.getElementById("vistaLista").hidden = !!n;
+    document.getElementById("vistaArticulo").hidden = !n;
+    if (!n) { document.title = "Noticias — Super Hanc Petram"; return; }
+    document.title = n.titulo + " — Super Hanc Petram";
+    document.getElementById("artTitulo").textContent = n.titulo;
+    document.getElementById("artMeta").innerHTML =
+      '<span class="insignia area-i">' + esc(n.categoria || "Noticias") + '</span> <span class="insignia punto">·</span> ' +
+      '<span class="insignia formato">' + esc(window.SHP_fecha(n.fecha)) + '</span>' +
+      (n.ejemplo ? ' <span class="insignia ejemplo">Ejemplo</span>' : "");
+    document.getElementById("artCuerpo").innerHTML = (n.cuerpo || []).map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("");
+    document.getElementById("artEnlace").innerHTML = n.enlace ? '<a class="boton" href="' + esc(n.enlace.url) + '">' + esc(n.enlace.texto) + '</a>' : "";
+    window.scrollTo(0, 0);
+  }
+  window.addEventListener("hashchange", mostrar);
+  mostrar();
+})();
+</script>
+</body>
+</html>

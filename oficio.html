@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oficio Divino — Super Hanc Petram</title>
+<meta name="description" content="El Oficio Divino de cada día, en latín y español, según el calendario de la FSSP en Guadalajara.">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;0,700;1,500&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<header class="encabezado">
+  <div class="contenedor">
+    <a class="logo" href="index.html"><img src="assets/shp-logo.png" alt="Super Hanc Petram — Difusión, FSSP en Guadalajara"></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menú</button>
+    <nav class="nav" id="nav">
+      <a href="ordo.html" aria-current="page">Ordo</a>
+      <a href="index.html#biblioteca">Biblioteca</a>
+      <a href="lecturas.html">Lecturas</a>
+      <a href="liturgia.html">Liturgia</a>
+      <a href="videos.html">Videos</a>
+      <a href="noticias.html">Noticias</a>
+    </nav>
+  </div>
+</header>
+
+<main class="of-main">
+  <div class="contenedor">
+    <div class="of-cab">
+      <a class="volver" id="volverOrdo" href="ordo.html">← Ordo del día</a>
+      <p class="sobretitulo" id="ofFecha"></p>
+      <h1 id="ofTitulo">Oficio Divino</h1>
+      <p class="of-latin" id="ofLatin"></p>
+      <div class="ordo-tags" id="ofTags" style="justify-content:center"></div>
+      <p class="of-aviso" id="ofAviso" hidden></p>
+    </div>
+
+    <nav class="of-horas" aria-label="Horas del Oficio">
+      <div class="of-principales" id="horasPrincipales"></div>
+      <div class="of-menores" id="horasMenores"></div>
+    </nav>
+
+    <div class="rito-controles">
+      <div class="chips" role="group" aria-label="Idioma">
+        <button class="chip" data-modo="ambos" aria-pressed="true">Latín y español</button>
+        <button class="chip" data-modo="la" aria-pressed="false">Solo latín</button>
+        <button class="chip" data-modo="es" aria-pressed="false">Solo español</button>
+      </div>
+      <div class="chips">
+        <button class="chip" id="diaAnt">← Día anterior</button>
+        <button class="chip" id="diaSig">Día siguiente →</button>
+      </div>
+    </div>
+
+    <h2 class="of-hora-tit" id="horaTitulo"></h2>
+    <div class="rito-texto modo-ambos of-texto" id="texto"><p class="of-cargando">Cargando…</p></div>
+
+    <p class="rito-fuente">Textos del Oficio: <a href="https://www.divinumofficium.com" target="_blank" rel="noopener">The Divinum Officium Project</a> (licencia MIT), según las rúbricas de 1962 y el calendario de la FSSP en Guadalajara.</p>
+  </div>
+</main>
+
+<footer class="pie">
+  <div class="contenedor">
+    <a class="logo" href="index.html"><img src="assets/shp-logo.png" alt="Super Hanc Petram"></a>
+    <div class="pie-enlaces"><a href="donar.html">Donar</a><a href="ordo.html">Ordo 2027</a><a href="ahora.html">Rezar ahora</a><a href="liturgia.html">Liturgia</a><span>Contacto: difusion@fssp.mx</span></div>
+    <div>© <span id="anio"></span> FSSP en Guadalajara · Departamento de Difusión</div>
+  </div>
+</footer>
+
+<script src="comun.js"></script>
+<script src="ordo-2027.js"></script>
+<script src="oficio-config.js"></script>
+<script>
+(function () {
+  var esc = window.SHP_esc;
+  var CFG = window.SHP_OFICIO;
+  var HORAS = CFG.horas;
+  var ORDO = {}; (window.SHP_ORDO || []).forEach(function (d) { ORDO[d.fecha] = d; });
+  var MESES = ["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"];
+  var estado = { fecha: null, hora: null };
+  var cache = {};
+
+  function leerHash() {
+    var m = (location.hash || "").match(/^#(\d{4}-\d{2}-\d{2})-([a-z]+)$/);
+    if (m && HORAS.some(function (h) { return h.id === m[2]; })) return { fecha: m[1], hora: m[2] };
+    return window.SHP_oficioAhora();
+  }
+  function archivo(f, h) { return CFG.carpeta + f.slice(0, 4) + "/" + f.slice(5) + (h === "maitines" ? "-maitines" : "") + ".json"; }
+  function cargar(f, h) {
+    var url = archivo(f, h);
+    if (cache[url]) return Promise.resolve(cache[url]);
+    return fetch(url).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (j) { cache[url] = j; return j; });
+  }
+  function botones() {
+    function b(h) {
+      return '<a class="of-hora' + (h.id === estado.hora ? " activa" : "") + '" href="#' + estado.fecha + "-" + h.id + '">' +
+        '<span class="h-nom">' + h.nombre + '</span>' + (h.principal ? '<span class="h-lat">' + h.latin + '</span>' : "") + '</a>';
+    }
+    document.getElementById("horasPrincipales").innerHTML = HORAS.filter(function (h) { return h.principal; }).map(b).join("");
+    document.getElementById("horasMenores").innerHTML = HORAS.filter(function (h) { return !h.principal; }).map(b).join("");
+  }
+  function cabecera(j) {
+    var f = new Date(estado.fecha + "T12:00:00"), o = ORDO[estado.fecha];
+    document.getElementById("ofFecha").textContent = (o ? o.dia + " " : "") + f.getDate() + " de " + MESES[f.getMonth()] + " de " + f.getFullYear();
+    var tit = o ? (o.opciones.length ? o.opciones.map(function (x) { return x.titulo.split(",")[0]; }).join(" / ") : o.titulo) : "";
+    document.getElementById("ofTitulo").textContent = (tit || (j && j.encabezado[0]) || "Oficio Divino").replace(/\*/g, "");
+    document.getElementById("ofLatin").textContent = j ? j.encabezado.join(" · ").replace(/:\s·/g, ":") : "";
+    document.getElementById("ofTags").innerHTML = o ? '<span class="clase">' + o.clase + ' clase</span><span class="color-tag"><span class="c-punto c-' + o.color + '"></span>' + o.color + '</span>' : "";
+    var pend = CFG.pendientes[estado.fecha.slice(5)];
+    var av = document.getElementById("ofAviso");
+    av.hidden = !pend;
+    if (pend) av.textContent = "Nuestro calendario celebra hoy: " + pend + ". Su texto propio aún no está incorporado; mientras tanto se muestra el Oficio del calendario general.";
+    document.getElementById("volverOrdo").href = "ordo.html#d" + estado.fecha;
+  }
+  function pintar() {
+    var h = HORAS.filter(function (x) { return x.id === estado.hora; })[0];
+    document.getElementById("horaTitulo").innerHTML = h.nombre + ' <span>' + h.latin + '</span>';
+    document.title = h.nombre + " · " + estado.fecha + " — Oficio Divino · Super Hanc Petram";
+    botones();
+    var t = document.getElementById("texto");
+    t.innerHTML = '<p class="of-cargando">Cargando…</p>';
+    cargar(estado.fecha, estado.hora).then(function (j) {
+      cabecera(j);
+      var filas = j.horas[estado.hora] || [];
+      t.innerHTML = filas.map(function (r) { return '<div class="par"><div class="col la" lang="la">' + r[0] + '</div><div class="col es">' + r[1] + '</div></div>'; }).join("");
+    }).catch(function () {
+      cabecera(null);
+      t.innerHTML = '<p class="of-cargando">El Oficio de este día aún no está disponible.</p>';
+    });
+  }
+  function mover(n) {
+    var d = new Date(estado.fecha + "T12:00:00"); d.setDate(d.getDate() + n);
+    location.hash = window.SHP_iso(d) + "-" + estado.hora;
+  }
+  document.getElementById("diaAnt").addEventListener("click", function () { mover(-1); });
+  document.getElementById("diaSig").addEventListener("click", function () { mover(1); });
+  Array.prototype.forEach.call(document.querySelectorAll("[data-modo]"), function (b) {
+    b.addEventListener("click", function () {
+      document.getElementById("texto").className = "rito-texto of-texto modo-" + b.getAttribute("data-modo");
+      Array.prototype.forEach.call(document.querySelectorAll("[data-modo]"), function (x) { x.setAttribute("aria-pressed", x === b); });
+      try { localStorage.setItem("shp-modo", b.getAttribute("data-modo")); } catch (e) {}
+    });
+  });
+  try { var m = localStorage.getItem("shp-modo"); if (m) document.querySelector('[data-modo="' + m + '"]').click(); } catch (e) {}
+  function ir() { var s = leerHash(); estado.fecha = s.fecha; estado.hora = s.hora; pintar(); window.scrollTo(0, 0); }
+  window.addEventListener("hashchange", ir);
+  ir();
+})();
+</script>
+</body>
+</html>

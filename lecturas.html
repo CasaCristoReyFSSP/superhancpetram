@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lecturas recomendadas — Super Hanc Petram</title>
+<meta name="description" content="Lecturas para un católico bien formado: formación espiritual, formación intelectual y literatura, recomendadas cada mes por la FSSP en Guadalajara.">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;0,700;1,500&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<header class="encabezado">
+  <div class="contenedor">
+    <a class="logo" href="index.html"><img src="assets/shp-logo.png" alt="Super Hanc Petram — Difusión, FSSP en Guadalajara"></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menú</button>
+    <nav class="nav" id="nav">
+      <a href="ordo.html">Ordo</a>
+      <a href="index.html#biblioteca">Biblioteca</a>
+      <a href="lecturas.html" aria-current="page">Lecturas</a>
+      <a href="liturgia.html">Liturgia</a>
+      <a href="videos.html">Videos</a>
+      <a href="noticias.html">Noticias</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="portada portada-guia">
+    <img class="esquina si" src="assets/ornamento-esquina.png" alt="">
+    <img class="esquina sd" src="assets/ornamento-esquina.png" alt="">
+    <img class="esquina ii" src="assets/ornamento-esquina.png" alt="">
+    <img class="esquina id" src="assets/ornamento-esquina.png" alt="">
+    <div class="contenedor">
+      <p class="sobretitulo">Para un católico bien formado</p>
+      <h1>Lecturas recomendadas</h1>
+      <p class="intro">Cada mes, en el boletín de la comunidad, recomendamos tres libros: uno de formación espiritual, uno de formación intelectual y uno de literatura. Aquí los reunimos todos, con su edición gratuita cuando existe.</p>
+    </div>
+  </section>
+
+  <section class="seccion">
+    <div class="contenedor">
+      <div class="lect-del-mes" id="delMes"></div>
+
+      <div class="filtros">
+        <div class="grupo-filtro">
+          <div class="etiqueta">Formación</div>
+          <div class="chips" id="filtroCat"></div>
+        </div>
+        <div class="grupo-filtro">
+          <div class="etiqueta">Disponibilidad</div>
+          <div class="chips" id="filtroLibre"></div>
+        </div>
+      </div>
+      <p class="resultado-info" id="info"></p>
+      <div class="lect-lista" id="lista"></div>
+      <p class="lect-aviso">Las ediciones gratuitas enlazan a bibliotecas digitales que las publican legalmente. Los enlaces de compra son orientativos; algunos títulos también pueden conseguirse en la librería parroquial.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="pie">
+  <div class="contenedor">
+    <a class="logo" href="index.html"><img src="assets/shp-logo.png" alt="Super Hanc Petram"></a>
+    <div class="pie-enlaces"><a href="donar.html">Donar</a>
+      <a href="ordo.html">Ordo 2027</a>
+      <a href="index.html#biblioteca">Biblioteca</a>
+      <a href="liturgia.html">Liturgia</a>
+      <a href="videos.html">Videos</a>
+      <a href="https://misaenlatin.mx/boletin-semanal">Boletín semanal</a>
+      <span>Contacto: difusion@fssp.mx</span>
+    </div>
+    <div>© <span id="anio"></span> FSSP en Guadalajara · Departamento de Difusión</div>
+  </div>
+</footer>
+
+<script src="comun.js"></script>
+<script src="lecturas.js"></script>
+<script>
+(function () {
+  var esc = window.SHP_esc;
+  var CAT = { espiritual: "Formación espiritual", intelectual: "Formación intelectual", literatura: "Literatura" };
+  var MESES = ["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"];
+  var L = window.SHP_LECTURAS || [];
+  var estado = { cat: "todas", libre: "todos" };
+  function mes(m) { var p = m.split("-"); return MESES[+p[1] - 1] + " " + p[0]; }
+  function ultimo(l) { return l.meses.slice().sort().pop(); }
+
+  function libro(l, grande) {
+    var acc = "";
+    if (l.libre) acc += '<a class="lect-btn libre ' + l.libre.tipo + '" href="' + esc(l.libre.url) + '" target="_blank" rel="noopener">' + (l.libre.tipo === "ingles" ? "Leer gratis (en inglés)" : "Leer gratis") + '</a>';
+    if (l.comprar) acc += '<a class="lect-btn comprar" href="' + esc(l.comprar) + '" target="_blank" rel="noopener">Comprar</a>';
+    return '<article class="lect' + (grande ? " grande" : "") + ' cat-' + l.categoria + '">' +
+      '<div class="lomo" aria-hidden="true"><span>' + esc(l.autor.split(",")[0].trim().split(" ").pop()) + '</span></div>' +
+      '<div class="lect-cuerpo">' +
+        '<div class="meta"><span class="insignia area-i">' + CAT[l.categoria] + '</span>' +
+        '<span class="insignia punto">·</span><span class="insignia formato">Boletín de ' + l.meses.map(mes).join(" y ") + '</span></div>' +
+        '<h3>' + esc(l.titulo) + '</h3><p class="autor">' + esc(l.autor) + '</p>' +
+        '<p class="desc">' + esc(l.nota) + '</p>' +
+        (l.libre ? '<p class="lect-libre">' + esc(l.libre.texto) + '</p>' : "") +
+        '<div class="lect-acciones">' + acc + '</div>' +
+      '</div></article>';
+  }
+
+  // Los tres del mes más reciente
+  var reciente = L.map(ultimo).sort().pop();
+  var tres = L.filter(function (l) { return ultimo(l) === reciente; });
+  document.getElementById("delMes").innerHTML =
+    '<div class="seccion-titulo"><div class="divisor"><span></span></div><h2>Lecturas de ' + mes(reciente) + '</h2><p>Las recomendaciones más recientes del boletín.</p></div>' +
+    '<div class="lect-tres">' + tres.map(function (l) { return libro(l, true); }).join("") + '</div>' +
+    '<div class="seccion-titulo" style="margin-top:70px"><div class="divisor"><span></span></div><h2>Todas las lecturas</h2></div>';
+
+  function chips(cont, ops, clave) {
+    var el = document.getElementById(cont);
+    el.innerHTML = ops.map(function (o) { return '<button class="chip" data-v="' + o[0] + '" aria-pressed="' + (estado[clave] === o[0]) + '">' + o[1] + '</button>'; }).join("");
+    Array.prototype.forEach.call(el.querySelectorAll(".chip"), function (c) {
+      c.addEventListener("click", function () { estado[clave] = c.getAttribute("data-v"); pintar(); });
+    });
+  }
+  function pintar() {
+    chips("filtroCat", [["todas", "Todas"], ["espiritual", "Espiritual"], ["intelectual", "Intelectual"], ["literatura", "Literatura"]], "cat");
+    chips("filtroLibre", [["todos", "Todos"], ["libre", "Con edición gratuita"]], "libre");
+    var lista = L.filter(function (l) {
+      return (estado.cat === "todas" || l.categoria === estado.cat) && (estado.libre === "todos" || l.libre);
+    }).sort(function (a, b) { return ultimo(b).localeCompare(ultimo(a)); });
+    document.getElementById("info").textContent = lista.length + (lista.length === 1 ? " libro" : " libros");
+    document.getElementById("lista").innerHTML = lista.map(function (l) { return libro(l); }).join("");
+  }
+  pintar();
+})();
+</script>
+</body>
+</html>

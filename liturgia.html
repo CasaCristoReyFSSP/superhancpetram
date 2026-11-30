@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recursos litúrgicos — Super Hanc Petram</title>
+<meta name="description" content="Recursos litúrgicos y devocionales para sacerdotes y parroquias: bendiciones, folletos de los sacramentos y la edición bilingüe del Ritual Romano.">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;0,700;1,500&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<header class="encabezado">
+  <div class="contenedor">
+    <a class="logo" href="index.html"><img src="assets/shp-logo.png" alt="Super Hanc Petram — Difusión, FSSP en Guadalajara"></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menú</button>
+    <nav class="nav" id="nav">
+      <a href="ordo.html">Ordo</a>
+      <a href="index.html#biblioteca">Biblioteca</a>
+      <a href="lecturas.html">Lecturas</a>
+      <a href="liturgia.html" aria-current="page">Liturgia</a>
+      <a href="videos.html">Videos</a>
+      <a href="noticias.html">Noticias</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="portada portada-guia">
+    <img class="esquina si" src="assets/ornamento-esquina.png" alt="">
+    <img class="esquina sd" src="assets/ornamento-esquina.png" alt="">
+    <img class="esquina ii" src="assets/ornamento-esquina.png" alt="">
+    <img class="esquina id" src="assets/ornamento-esquina.png" alt="">
+    <div class="contenedor">
+      <p class="sobretitulo">Para sacerdotes y parroquias</p>
+      <h1>Recursos litúrgicos</h1>
+      <p class="intro">Ritos, bendiciones y folletos de los sacramentos según los libros litúrgicos de 1962, en latín y español, listos para usar en la parroquia y para entregar a los fieles.</p>
+    </div>
+  </section>
+
+  <section class="seccion">
+    <div class="contenedor">
+      <div class="rituale">
+        <div class="rituale-txt">
+          <p class="sobretitulo" style="margin-bottom:6px">Proyecto en curso</p>
+          <h2>Rituale Romanum<br><span>Edición bilingüe latín–español</span></h2>
+          <p>Una traducción completa del Ritual Romano, con el texto latino y el español en columnas paralelas. Cada sección se publica aquí a medida que se termina y se revisa.</p>
+          <div class="rituale-leyenda">
+            <span class="estado publicado">Publicado</span>
+            <span class="estado revision">En revisión</span>
+            <span class="estado traduccion">En traducción</span>
+            <span class="estado pendiente">Pendiente</span>
+          </div>
+        </div>
+        <ol class="rituale-lista" id="rituale"></ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion" style="background:var(--fondo)" id="folletos">
+    <div class="contenedor">
+      <div class="seccion-titulo">
+        <div class="divisor"><span></span></div>
+        <h2>Ritos y folletos</h2>
+        <p>Para leer en línea, imprimir o descargar.</p>
+      </div>
+      <div class="filtros">
+        <div class="grupo-filtro">
+          <div class="etiqueta">Categoría</div>
+          <div class="chips" id="filtroCat"></div>
+        </div>
+        <div class="grupo-filtro">
+          <div class="etiqueta">Para</div>
+          <div class="chips" id="filtroPub"></div>
+        </div>
+      </div>
+      <div class="rejilla" id="folletosLista"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="pie">
+  <div class="contenedor">
+    <a class="logo" href="index.html"><img src="assets/shp-logo.png" alt="Super Hanc Petram"></a>
+    <div class="pie-enlaces"><a href="donar.html">Donar</a>
+      <a href="lecturas.html">Lecturas</a>
+      <a href="ordo.html">Ordo 2027</a>
+      <a href="index.html#biblioteca">Biblioteca</a>
+      <a href="guia-misa.html">Guía de la Misa</a>
+      <a href="videos.html">Videos</a>
+      <a href="noticias.html">Noticias</a>
+      <a href="https://misaenlatin.mx">misaenlatin.mx</a>
+      <span>Contacto: difusion@fssp.mx</span>
+    </div>
+    <div>© <span id="anio"></span> FSSP en Guadalajara · Departamento de Difusión</div>
+  </div>
+</footer>
+
+<script src="comun.js"></script>
+<script src="liturgicos.js"></script>
+<script>
+(function () {
+  var esc = window.SHP_esc;
+  var CATS = { sacramentos: "Sacramentos", bendiciones: "Bendiciones", exequias: "Exequias", procesiones: "Procesiones", devociones: "Devociones", parroquia: "Vida parroquial" };
+  var PUB = { sacerdotes: "Sacerdotes", fieles: "Fieles", ambos: "Sacerdotes y fieles" };
+  var EST = { publicado: "Publicado", revision: "En revisión", traduccion: "En traducción", pendiente: "Pendiente" };
+  var estado = { cat: "todas", pub: "todos" };
+  var folletos = window.SHP_FOLLETOS || [];
+
+  document.getElementById("rituale").innerHTML = (window.SHP_RITUALE || []).map(function (s) {
+    return '<li><span class="r-sec">' + esc(s.seccion) + '</span><span class="estado ' + s.estado + '">' + EST[s.estado] + '</span></li>';
+  }).join("");
+
+  function chips(cont, ops, clave) {
+    var el = document.getElementById(cont);
+    el.innerHTML = ops.map(function (o) { return '<button class="chip" data-v="' + o[0] + '" aria-pressed="' + (estado[clave] === o[0]) + '">' + o[1] + '</button>'; }).join("");
+    Array.prototype.forEach.call(el.querySelectorAll(".chip"), function (c) {
+      c.addEventListener("click", function () { estado[clave] = c.getAttribute("data-v"); pintar(); });
+    });
+  }
+  function pintar() {
+    var usadas = Object.keys(CATS).filter(function (k) { return folletos.some(function (f) { return f.categoria === k; }); });
+    chips("filtroCat", [["todas", "Todas"]].concat(usadas.map(function (k) { return [k, CATS[k]]; })), "cat");
+    chips("filtroPub", [["todos", "Todos"], ["sacerdotes", "Sacerdotes"], ["fieles", "Fieles"]], "pub");
+    var lista = folletos.filter(function (f) {
+      if (estado.cat !== "todas" && f.categoria !== estado.cat) return false;
+      if (estado.pub !== "todos" && f.publico !== estado.pub && f.publico !== "ambos") return false;
+      return true;
+    });
+    document.getElementById("folletosLista").innerHTML = lista.length ? lista.map(function (f) {
+      var acciones = "";
+      if (f.rito) acciones += '<a class="abrir" href="rito.html#' + esc(f.rito) + '">Leer en línea →</a>';
+      if (f.archivo) acciones += '<a class="abrir" href="' + esc(f.archivo) + '">Descargar PDF ↓</a>';
+      if (!acciones) acciones = '<span class="proximamente">Próximamente</span>';
+      return '<article class="tarjeta folleto">' +
+        '<div class="meta"><span class="insignia area-i">' + esc(CATS[f.categoria] || f.categoria) + '</span>' +
+        '<span class="insignia punto">·</span><span class="insignia formato">' + esc(PUB[f.publico] || "") + '</span>' +
+        (f.borrador ? '<span class="insignia ejemplo">Borrador</span>' : "") + '</div>' +
+        '<h3>' + esc(f.titulo) + '</h3><p class="desc">' + esc(f.descripcion) + '</p>' +
+        '<div class="acciones">' + acciones + '</div></article>';
+    }).join("") : '<div class="vacio">No hay recursos en esta categoría todavía.</div>';
+  }
+  pintar();
+})();
+</script>
+</body>
+</html>

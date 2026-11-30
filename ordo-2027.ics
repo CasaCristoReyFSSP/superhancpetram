@@ -1,0 +1,4085 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Super Hanc Petram//Ordo 2027 FSSP Guadalajara//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ordo 2027 · FSSP Guadalajara
+X-WR-TIMEZONE:America/Mexico_City
+X-WR-CALDESC:Ordo litúrgico 2027 (rúbricas de 1962) de la FSSP en Guadalajara
+BEGIN:VEVENT
+UID:ordo-2027-01-01@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Circuncisión del Señor — Octava de Navidad
+DESCRIPTION:I clase · Blanco · PRECEPTO\nMisa: Gloria. Credo. Prefacio 
+ de Navidad.\nOficio: Te Deum. II Vísperas de Circuncisión del Señor 
+ — Octava de Navidad.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-01-02@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Santa María en sábado
+DESCRIPTION:IV clase · Blanco\nMisa: Gloria. Sin Credo. Prefacio de la S
+ antísima Virgen (Et te in veneratione).\nOficio: Te Deum. I Vísperas d
+ e El Santo Nombre de Jesús.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-01-03@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:El Santo Nombre de Jesús
+DESCRIPTION:II clase · Blanco · PRECEPTO\nMisa: Gloria. Credo. Prefacio
+  de Navidad.\nOficio: Te Deum. II Vísperas de El Santo Nombre de Jesús
+ .
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-01-04@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Feria de Navidad
+DESCRIPTION:IV clase · Blanco\nMisa: Sin Gloria. Sin Credo. Prefacio de 
+ Navidad.\nOficio: Sin Te Deum. Vísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-01-05@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Feria de Navidad
+DESCRIPTION:IV clase · Blanco\nConmemoraciones: San Telésforo\, Papa y 
+ Mártir.\nMisa: Sin Gloria. Sin Credo. Prefacio de Navidad.\nOficio: Sin
+  Te Deum. I Vísperas de La Epifanía del Señor.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-01-06@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:La Epifanía del Señor
+DESCRIPTION:I clase · Blanco\nMisa: Gloria. Credo. Prefacio de Epifanía
+ .\nOficio: Te Deum. II Vísperas de La Epifanía del Señor.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-01-07@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Feria de Epifanía
+DESCRIPTION:IV clase · Blanco\nMisa: Sin Gloria. Sin Credo. Prefacio de 
+ Epifanía.\nOficio: Sin Te Deum. Vísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-01-08@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Feria de Epifanía
+DESCRIPTION:IV clase · Blanco · ABS. COMPLETA\, PENITENCIA\nMisa: Sin G
+ loria. Sin Credo. Prefacio de Epifanía.\nOficio: Sin Te Deum. Vísperas
+  de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-01-09@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Santa María en sábado
+DESCRIPTION:IV clase · Blanco\nMisa: Gloria. Sin Credo. Prefacio de la S
+ antísima Virgen (Et te in veneratione).\nOficio: Te Deum. I Vísperas d
+ e La Sagrada Familia\, Jesús\, María y José.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-01-10@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:La Sagrada Familia\, Jesús\, María y José
+DESCRIPTION:II clase · Blanco · PRECEPTO\nMisa: Gloria. Credo. Prefacio
+  de Epifanía.\nOficio: Te Deum. II Vísperas de La Sagrada Familia\, Je
+ sús\, María y José.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-01-11@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Feria de Epifanía
+DESCRIPTION:IV clase · Blanco\nConmemoraciones: San Higinio\, Papa y Má
+ rtir.\nMisa: Sin Gloria. Sin Credo. Prefacio de Epifanía.\nOficio: Sin 
+ Te Deum. Vísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-01-12@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Feria de Epifanía
+DESCRIPTION:IV clase · Blanco\nMisa: Sin Gloria. Sin Credo. Prefacio de 
+ Epifanía.\nOficio: Sin Te Deum. I Vísperas de Conmemoración del Bauti
+ smo de Nuestro Señor Jesucristo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-01-13@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Conmemoración del Bautismo de Nuestro Señor Jesucristo
+DESCRIPTION:II clase · Blanco\nMisa: Gloria. Credo. Prefacio de Epifaní
+ a.\nOficio: Te Deum. II Vísperas de Conmemoración del Bautismo de Nues
+ tro Señor Jesucristo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-01-14@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:San Hilario\, Obispo y Doctor de la Iglesia
+DESCRIPTION:III clase · Blanco\nConmemoraciones: San Félix\, Presbíter
+ o y Mártir.\nMisa: Gloria. Credo. Prefacio Común.\nOficio: Te Deum. II
+  Vísperas de San Hilario\, Obispo y Doctor de la Iglesia.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-01-15@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:San Pablo\, primer ermitaño\, Confesor
+DESCRIPTION:III clase · Blanco · ABS. COMPLETA\, PENITENCIA\nConmemorac
+ iones: San Mauro\, Abad.\nMisa: Gloria. Sin Credo. Prefacio Común.\nOfi
+ cio: Te Deum. II Vísperas de San Pablo\, primer ermitaño\, Confesor.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-01-16@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:San Marcelo I\, Papa y Mártir
+DESCRIPTION:III clase · Rojo\nMisa: Gloria. Sin Credo. Prefacio Común.\
+ nOficio: Te Deum. I Vísperas de Segundo Domingo después de Epifanía.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-01-17@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Segundo Domingo después de Epifanía
+DESCRIPTION:II clase · Verde · PRECEPTO\nMisa: Gloria. Credo. Prefacio 
+ de la Santísima Trinidad.\nOficio: Te Deum. I Vísperas de Cátedra de 
+ San Pedro en Roma\, con conmemoración de Segundo Domingo después de Ep
+ ifanía.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-01-18@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Cátedra de San Pedro en Roma
+DESCRIPTION:I clase · Blanco\nMisa: Gloria. Credo. Prefacio de los Após
+ toles. Misa de la Cátedra de San Pedro.\nOficio: Te Deum. II Vísperas 
+ de Cátedra de San Pedro en Roma.\nFiesta patronal de la FSSP
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-01-19@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Feria
+DESCRIPTION:IV clase · Verde\nConmemoraciones: Santos Mario\, Marta\, Au
+ difaz y Ábaco\, Mártires\; San Canuto\, Rey y Mártir.\nMisa: Sin Glor
+ ia. Sin Credo. Prefacio Común.\nOficio: Sin Te Deum. Vísperas de la fe
+ ria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-01-20@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Santos Fabián\, Papa\, y Sebastián\, Mártires
+DESCRIPTION:III clase · Rojo\nMisa: Gloria. Sin Credo. Prefacio Común.\
+ nOficio: Te Deum. II Vísperas de Santos Fabián\, Papa\, y Sebastián\,
+  Mártires.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-01-21@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Santa Inés\, Virgen y Mártir
+DESCRIPTION:III clase · Rojo\nMisa: Gloria. Sin Credo. Prefacio Común.\
+ nOficio: Te Deum. II Vísperas de Santa Inés\, Virgen y Mártir.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-01-22@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Santos Vicente y Anastasio\, Mártires
+DESCRIPTION:III clase · Rojo · ABS. COMPLETA\, PENITENCIA\nMisa: Gloria
+ . Sin Credo. Prefacio Común.\nOficio: Te Deum. II Vísperas de Santos V
+ icente y Anastasio\, Mártires.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-01-23@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:San Raimundo de Peñafort\, Confesor
+DESCRIPTION:III clase · Blanco\nConmemoraciones: Santa Emerenciana\, Vir
+ gen y Mártir.\nMisa: Gloria. Sin Credo. Prefacio Común.\nOficio: Te De
+ um. I Vísperas de Domingo de Septuagésima.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-01-24@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Domingo de Septuagésima
+DESCRIPTION:II clase · Morado · PRECEPTO\nConmemoraciones: Nuestra Señ
+ ora de la Paz.\nMisa: Sin Gloria. Credo. Prefacio de la Santísima Trini
+ dad.\nOficio: Sin Te Deum. II Vísperas de Domingo de Septuagésima.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-01-25@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Conversión de San Pablo Apóstol
+DESCRIPTION:III clase · Blanco\nConmemoraciones: San Pedro Apóstol.\nMi
+ sa: Gloria. Sin Credo. Prefacio de los Apóstoles.\nOficio: Te Deum. II 
+ Vísperas de Conversión de San Pablo Apóstol.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-01-26@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:San Policarpo\, Obispo y Mártir
+DESCRIPTION:III clase · Rojo\nMisa: Gloria. Sin Credo. Prefacio Común.\
+ nOficio: Te Deum. II Vísperas de San Policarpo\, Obispo y Mártir.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-01-27@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:San Juan Crisóstomo\, Obispo\, Confesor y Doctor de la Iglesia
+DESCRIPTION:III clase · Blanco\nMisa: Gloria. Credo. Prefacio Común.\nO
+ ficio: Te Deum. II Vísperas de San Juan Crisóstomo\, Obispo\, Confesor
+  y Doctor de la Iglesia.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-01-28@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:San Pedro Nolasco\, Confesor
+DESCRIPTION:III clase · Blanco\nConmemoraciones: Santa Inés\, Virgen y 
+ Mártir (segunda fiesta).\nMisa: Gloria. Sin Credo. Prefacio Común.\nOf
+ icio: Te Deum. II Vísperas de San Pedro Nolasco\, Confesor.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-01-29@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:San Francisco de Sales\, Obispo\, Confesor y Doctor de la Iglesia
+DESCRIPTION:III clase · Blanco · ABS. COMPLETA\, PENITENCIA\nMisa: Glor
+ ia. Credo. Prefacio Común.\nOficio: Te Deum. II Vísperas de San Franci
+ sco de Sales.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-01-30@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Santa Martina\, Virgen y Mártir
+DESCRIPTION:III clase · Rojo\nMisa: Gloria. Sin Credo. Prefacio Común.\
+ nOficio: Te Deum. I Vísperas de Domingo de Sexagésima.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-01-31@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Domingo de Sexagésima
+DESCRIPTION:II clase · Morado · PRECEPTO\nMisa: Sin Gloria. Credo. Pref
+ acio de la Santísima Trinidad.\nOficio: Sin Te Deum. II Vísperas de Do
+ mingo de Sexagésima.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-02-01@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:San Ignacio\, Obispo y Mártir
+DESCRIPTION:III clase · Rojo\nMisa: Gloria. Sin Credo. Prefacio Común.\
+ nOficio: Te Deum. I Vísperas de Purificación de la Santísima Virgen M
+ aría.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-02-02@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Purificación de la Santísima Virgen María
+DESCRIPTION:II clase · Blanco\nMisa: Gloria. Credo. Prefacio de Navidad.
+ \nOficio: Te Deum. II Vísperas de Purificación de la Santísima Virgen
+  María.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-02-03@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Feria
+DESCRIPTION:IV clase · Morado\nConmemoraciones: San Blas\, Obispo y Már
+ tir.\nMisa: Sin Gloria. Sin Credo. Prefacio Común.\nOficio: Sin Te Deum
+ . Vísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-02-04@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:San Andrés Corsino\, Obispo y Confesor
+DESCRIPTION:III clase · Blanco\nMisa: Gloria. Sin Credo. Prefacio Común
+ .\nOficio: Te Deum. II Vísperas de San Andrés Corsino\, Obispo y Confe
+ sor.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-02-05@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:San Felipe de Jesús\, Protomártir mexicano
+DESCRIPTION:III clase · Rojo · ABS. COMPLETA\, PENITENCIA\nConmemoracio
+ nes: Santa Águeda\, Virgen y Mártir.\nMisa: Gloria. Sin Credo. Prefaci
+ o Común. Misa del común de un mártir no obispo\, con colecta propia.\
+ nOficio: Te Deum. II Vísperas de San Felipe de Jesús\, Protomártir me
+ xicano.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-02-06@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:San Tito\, Obispo y Confesor
+DESCRIPTION:III clase · Blanco\nConmemoraciones: Santa Dorotea\, Virgen 
+ y Mártir.\nMisa: Gloria. Sin Credo. Prefacio Común.\nOficio: Te Deum. 
+ I Vísperas de Domingo de Quincuagésima.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-02-07@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Domingo de Quincuagésima
+DESCRIPTION:II clase · Morado · PRECEPTO\nMisa: Sin Gloria. Credo. Pref
+ acio de la Santísima Trinidad.\nOficio: Sin Te Deum. II Vísperas de Do
+ mingo de Quincuagésima.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-02-08@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:San Juan de Mata\, Confesor
+DESCRIPTION:III clase · Blanco\nMisa: Gloria. Sin Credo. Prefacio Común
+ .\nOficio: Te Deum. II Vísperas de San Juan de Mata\, Confesor.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-02-09@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:San Cirilo de Alejandría\, Obispo\, Confesor y Doctor de la Igle
+ sia
+DESCRIPTION:III clase · Blanco\nConmemoraciones: Santa Apolonia\, Virgen
+  y Mártir.\nMisa: Gloria. Credo. Prefacio Común.\nOficio: Te Deum. I V
+ ísperas de Miércoles de Ceniza.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-02-10@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Miércoles de Ceniza
+DESCRIPTION:I clase · Morado · AYUNO\, ABS. COMPLETA\, PENITENCIA\nMisa
+ : Sin Gloria. Credo. Prefacio Común.\nOficio: Sin Te Deum. II Vísperas
+  de Miércoles de Ceniza.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-02-11@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Jueves después de Ceniza
+DESCRIPTION:III clase · Morado · AYUNO\, ABS. PARCIAL\, PENITENCIA\nCon
+ memoraciones: Aparición de la Santísima Virgen María en Lourdes.\nMis
+ a: Sin Gloria. Sin Credo. Prefacio de Cuaresma.\nOficio: Sin Te Deum. V
+ ísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-02-12@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Viernes después de Ceniza
+DESCRIPTION:III clase · Morado · AYUNO\, ABS. COMPLETA\, PENITENCIA\nCo
+ nmemoraciones: Los Siete Santos Fundadores de la Orden de los Siervos de
+  la B.V.M..\nMisa: Sin Gloria. Sin Credo. Prefacio de Cuaresma.\nOficio:
+  Sin Te Deum. Vísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-02-13@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Sábado después de Ceniza
+DESCRIPTION:III clase · Morado · AYUNO\, ABS. PARCIAL\, PENITENCIA\nMis
+ a: Sin Gloria. Sin Credo. Prefacio de Cuaresma.\nOficio: Sin Te Deum. I 
+ Vísperas de Primer Domingo de Cuaresma.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-02-14@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Primer Domingo de Cuaresma
+DESCRIPTION:I clase · Morado · PRECEPTO\nMisa: Sin Gloria. Credo. Prefa
+ cio de Cuaresma.\nOficio: Sin Te Deum. II Vísperas de Primer Domingo de
+  Cuaresma.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-02-15@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Feria de Cuaresma (Lunes de la 1.ª semana)
+DESCRIPTION:III clase · Morado · AYUNO\, ABS. PARCIAL\, PENITENCIA\nCon
+ memoraciones: Santos Faustino y Jovita\, Mártires.\nMisa: Sin Gloria. S
+ in Credo. Prefacio de Cuaresma.\nOficio: Sin Te Deum. Vísperas de la fe
+ ria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-02-16@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Feria de Cuaresma (Martes de la 1.ª semana)
+DESCRIPTION:III clase · Morado · AYUNO\, ABS. PARCIAL\, PENITENCIA\nMis
+ a: Sin Gloria. Sin Credo. Prefacio de Cuaresma.\nOficio: Sin Te Deum. V
+ ísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-02-17@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Miércoles de Témporas de Cuaresma
+DESCRIPTION:II clase · Morado · AYUNO\, ABS. PARCIAL\, PENITENCIA\nMisa
+ : Sin Gloria. Sin Credo. Prefacio de Cuaresma.\nOficio: Sin Te Deum. II 
+ Vísperas de Miércoles de Témporas de Cuaresma.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-02-18@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Feria de Cuaresma (Jueves de la 1.ª semana)
+DESCRIPTION:III clase · Morado · AYUNO\, ABS. PARCIAL\, PENITENCIA\nCon
+ memoraciones: San Simeón\, Obispo y Mártir.\nMisa: Sin Gloria. Sin Cre
+ do. Prefacio de Cuaresma.\nOficio: Sin Te Deum. Vísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-02-19@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Viernes de Témporas de Cuaresma
+DESCRIPTION:II clase · Morado · AYUNO\, ABS. COMPLETA\, PENITENCIA\nMis
+ a: Sin Gloria. Sin Credo. Prefacio de Cuaresma.\nOficio: Sin Te Deum. II
+  Vísperas de Viernes de Témporas de Cuaresma.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-02-20@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Sábado de Témporas de Cuaresma
+DESCRIPTION:II clase · Morado · AYUNO\, ABS. PARCIAL\, PENITENCIA\nMisa
+ : Sin Gloria. Sin Credo. Prefacio de Cuaresma.\nOficio: Sin Te Deum. I V
+ ísperas de Segundo Domingo de Cuaresma\, con conmemoración de Sábado 
+ de Témporas de Cuaresma.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-02-21@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Segundo Domingo de Cuaresma
+DESCRIPTION:I clase · Morado · PRECEPTO\nMisa: Sin Gloria. Credo. Prefa
+ cio de Cuaresma.\nOficio: Sin Te Deum. II Vísperas de Segundo Domingo d
+ e Cuaresma\, con conmemoración de Cátedra de San Pedro en Antioquía (
+ I Vísperas).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-02-22@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Cátedra de San Pedro en Antioquía
+DESCRIPTION:I clase · Blanco · AYUNO\, ABS. PARCIAL\, PENITENCIA\nConme
+ moraciones: Feria de Cuaresma (Lunes de la 2.ª semana).\nMisa: Gloria. 
+ Credo. Prefacio de los Apóstoles. Misa de la Cátedra de San Pedro.\nOf
+ icio: Te Deum. II Vísperas de Cátedra de San Pedro en Antioquía.\nFie
+ sta patronal de la FSSP (oficio pre-1960 de la Cátedra de Antioquía).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-02-23@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:Feria de Cuaresma (Martes de la 2.ª semana)
+DESCRIPTION:III clase · Morado · AYUNO\, ABS. PARCIAL\, PENITENCIA\nCon
+ memoraciones: San Pedro Damián\, Obispo\, Confesor y Doctor de la Igles
+ ia.\nMisa: Sin Gloria. Sin Credo. Prefacio de Cuaresma.\nOficio: Sin Te 
+ Deum. Vísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-02-24@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:San Matías\, Apóstol
+DESCRIPTION:II clase · Rojo · AYUNO\, ABS. PARCIAL\, PENITENCIA\nConmem
+ oraciones: Feria de Cuaresma (Miércoles de la 2.ª semana).\nMisa: Glor
+ ia. Credo. Prefacio de los Apóstoles.\nOficio: Te Deum. II Vísperas de
+  San Matías\, Apóstol.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-02-25@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Feria de Cuaresma (Jueves de la 2.ª semana)
+DESCRIPTION:III clase · Morado · AYUNO\, ABS. PARCIAL\, PENITENCIA\nCon
+ memoraciones: Beato Sebastián de Aparicio\, Confesor.\nMisa: Sin Gloria
+ . Sin Credo. Prefacio de Cuaresma.\nOficio: Sin Te Deum. Vísperas de la
+  feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-02-26@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Feria de Cuaresma (Viernes de la 2.ª semana)
+DESCRIPTION:III clase · Morado · AYUNO\, ABS. COMPLETA\, PENITENCIA\nMi
+ sa: Sin Gloria. Sin Credo. Prefacio de Cuaresma.\nOficio: Sin Te Deum. V
+ ísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-02-27@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Feria de Cuaresma (Sábado de la 2.ª semana)
+DESCRIPTION:III clase · Morado · AYUNO\, ABS. PARCIAL\, PENITENCIA\nCon
+ memoraciones: San Gabriel de la Dolorosa\, Confesor.\nMisa: Sin Gloria. 
+ Sin Credo. Prefacio de Cuaresma.\nOficio: Sin Te Deum. I Vísperas de Te
+ rcer Domingo de Cuaresma.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-02-28@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Tercer Domingo de Cuaresma
+DESCRIPTION:I clase · Morado · PRECEPTO\nMisa: Sin Gloria. Credo. Prefa
+ cio de Cuaresma.\nOficio: Sin Te Deum. II Vísperas de Tercer Domingo de
+  Cuaresma.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-03-01@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Feria de Cuaresma (Lunes de la 3.ª semana)
+DESCRIPTION:III clase · Morado · AYUNO\, ABS. PARCIAL\, PENITENCIA\nMis
+ a: Sin Gloria. Sin Credo. Prefacio de Cuaresma.\nOficio: Sin Te Deum. V
+ ísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-03-02@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Feria de Cuaresma (Martes de la 3.ª semana)
+DESCRIPTION:III clase · Morado · AYUNO\, ABS. PARCIAL\, PENITENCIA\nCon
+ memoraciones: Beato Bartolomé Gutiérrez\, Mártir.\nMisa: Sin Gloria. 
+ Sin Credo. Prefacio de Cuaresma.\nOficio: Sin Te Deum. Vísperas de la f
+ eria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-03-03@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Feria de Cuaresma (Miércoles de la 3.ª semana)
+DESCRIPTION:III clase · Morado · AYUNO\, ABS. PARCIAL\, PENITENCIA\nMis
+ a: Sin Gloria. Sin Credo. Prefacio de Cuaresma.\nOficio: Sin Te Deum. V
+ ísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-03-04@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Feria de Cuaresma (Jueves de la 3.ª semana)
+DESCRIPTION:III clase · Morado · AYUNO\, ABS. PARCIAL\, PENITENCIA\nCon
+ memoraciones: San Casimiro\, Confesor\; San Lucio I\, Papa y Mártir.\nM
+ isa: Sin Gloria. Sin Credo. Prefacio de Cuaresma.\nOficio: Sin Te Deum. 
+ Vísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-03-05@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Feria de Cuaresma (Viernes de la 3.ª semana)
+DESCRIPTION:III clase · Morado · AYUNO\, ABS. COMPLETA\, PENITENCIA\nMi
+ sa: Sin Gloria. Sin Credo. Prefacio de Cuaresma.\nOficio: Sin Te Deum. V
+ ísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-03-06@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Feria de Cuaresma (Sábado de la 3.ª semana)
+DESCRIPTION:III clase · Morado · AYUNO\, ABS. PARCIAL\, PENITENCIA\nCon
+ memoraciones: Santas Perpetua y Felicidad\, Mártires.\nMisa: Sin Gloria
+ . Sin Credo. Prefacio de Cuaresma.\nOficio: Sin Te Deum. I Vísperas de 
+ Cuarto Domingo de Cuaresma — Laetare.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-03-07@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Cuarto Domingo de Cuaresma — Laetare
+DESCRIPTION:I clase · Rosa · PRECEPTO\nMisa: Sin Gloria. Credo. Prefaci
+ o de Cuaresma.\nOficio: Sin Te Deum. II Vísperas de Cuarto Domingo de C
+ uaresma — Laetare.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-03-08@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Feria de Cuaresma (Lunes de la 4.ª semana)
+DESCRIPTION:III clase · Morado · AYUNO\, ABS. PARCIAL\, PENITENCIA\nCon
+ memoraciones: San Juan de Dios\, Confesor.\nMisa: Sin Gloria. Sin Credo.
+  Prefacio de Cuaresma.\nOficio: Sin Te Deum. Vísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-03-09@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Feria de Cuaresma (Martes de la 4.ª semana)
+DESCRIPTION:III clase · Morado · AYUNO\, ABS. PARCIAL\, PENITENCIA\nCon
+ memoraciones: Santa Francisca Romana\, Viuda.\nMisa: Sin Gloria. Sin Cre
+ do. Prefacio de Cuaresma.\nOficio: Sin Te Deum. Vísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-03-10@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:Feria de Cuaresma (Miércoles de la 4.ª semana)
+DESCRIPTION:III clase · Morado · AYUNO\, ABS. PARCIAL\, PENITENCIA\nCon
+ memoraciones: Los Cuarenta Santos Mártires de Sebaste.\nMisa: Sin Glori
+ a. Sin Credo. Prefacio de Cuaresma.\nOficio: Sin Te Deum. Vísperas de l
+ a feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-03-11@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Feria de Cuaresma (Jueves de la 4.ª semana)
+DESCRIPTION:III clase · Morado · AYUNO\, ABS. PARCIAL\, PENITENCIA\nMis
+ a: Sin Gloria. Sin Credo. Prefacio de Cuaresma.\nOficio: Sin Te Deum. V
+ ísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-03-12@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Feria de Cuaresma (Viernes de la 4.ª semana)
+DESCRIPTION:III clase · Morado · AYUNO\, ABS. COMPLETA\, PENITENCIA\nCo
+ nmemoraciones: San Gregorio I Magno\, Papa\, Confesor y Doctor de la Igl
+ esia.\nMisa: Sin Gloria. Sin Credo. Prefacio de Cuaresma.\nOficio: Sin T
+ e Deum. Vísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-03-13@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Feria de Cuaresma (Sábado de la 4.ª semana)
+DESCRIPTION:III clase · Morado · AYUNO\, ABS. PARCIAL\, PENITENCIA\nMis
+ a: Sin Gloria. Sin Credo. Prefacio de Cuaresma.\nOficio: Sin Te Deum. I 
+ Vísperas de Domingo de Pasión.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-03-14@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Domingo de Pasión
+DESCRIPTION:I clase · Morado · PRECEPTO\nMisa: Sin Gloria. Credo. Prefa
+ cio de la Santa Cruz.\nOficio: Sin Te Deum. II Vísperas de Domingo de P
+ asión.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-03-15@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Lunes de la semana de Pasión
+DESCRIPTION:III clase · Morado · AYUNO\, ABS. PARCIAL\, PENITENCIA\nMis
+ a: Sin Gloria. Sin Credo. Prefacio de la Santa Cruz.\nOficio: Sin Te Deu
+ m. Vísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-03-16@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:Martes de la semana de Pasión
+DESCRIPTION:III clase · Morado · AYUNO\, ABS. PARCIAL\, PENITENCIA\nMis
+ a: Sin Gloria. Sin Credo. Prefacio de la Santa Cruz.\nOficio: Sin Te Deu
+ m. Vísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-03-17@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Miércoles de la semana de Pasión
+DESCRIPTION:III clase · Morado · AYUNO\, ABS. PARCIAL\, PENITENCIA\nCon
+ memoraciones: San Patricio\, Obispo y Confesor.\nMisa: Sin Gloria. Sin C
+ redo. Prefacio de la Santa Cruz.\nOficio: Sin Te Deum. Vísperas de la f
+ eria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-03-18@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Jueves de la semana de Pasión
+DESCRIPTION:III clase · Morado · AYUNO\, ABS. PARCIAL\, PENITENCIA\nCon
+ memoraciones: San Cirilo de Jerusalén\, Obispo\, Confesor y Doctor de l
+ a Iglesia.\nMisa: Sin Gloria. Sin Credo. Prefacio de la Santa Cruz.\nOfi
+ cio: Sin Te Deum. I Vísperas de San José\, Esposo de la Santísima Vir
+ gen María\, Confesor.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-03-19@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:San José\, Esposo de la Santísima Virgen María\, Confesor
+DESCRIPTION:I clase · Blanco · AYUNO\, ABS. COMPLETA\, PENITENCIA\nConm
+ emoraciones: Viernes de la semana de Pasión.\nMisa: Gloria. Credo. Pref
+ acio de San José.\nOficio: Te Deum. II Vísperas de San José\, Esposo 
+ de la Santísima Virgen María\, Confesor.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-03-20@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Sábado de la semana de Pasión
+DESCRIPTION:III clase · Morado · AYUNO\, ABS. PARCIAL\, PENITENCIA\nMis
+ a: Sin Gloria. Sin Credo. Prefacio de la Santa Cruz.\nOficio: Sin Te Deu
+ m. I Vísperas de Domingo de Ramos.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-03-21@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Domingo de Ramos
+DESCRIPTION:I clase · Morado · PRECEPTO\nMisa: Sin Gloria. Credo. Prefa
+ cio de la Santa Cruz.\nOficio: Sin Te Deum. II Vísperas de Domingo de R
+ amos\, con conmemoración de Lunes Santo (I Vísperas).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-03-22@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Lunes Santo
+DESCRIPTION:I clase · Morado · AYUNO\, ABS. PARCIAL\, PENITENCIA\nMisa:
+  Sin Gloria. Credo. Prefacio de la Santa Cruz.\nOficio: Sin Te Deum. II 
+ Vísperas de Lunes Santo\, con conmemoración de Martes Santo (I Vísper
+ as).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-03-23@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:Martes Santo
+DESCRIPTION:I clase · Morado · AYUNO\, ABS. PARCIAL\, PENITENCIA\nMisa:
+  Sin Gloria. Credo. Prefacio de la Santa Cruz.\nOficio: Sin Te Deum. II 
+ Vísperas de Martes Santo\, con conmemoración de Miércoles Santo (I V
+ ísperas).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-03-24@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:Miércoles Santo
+DESCRIPTION:I clase · Morado · AYUNO\, ABS. PARCIAL\, PENITENCIA\nMisa:
+  Sin Gloria. Credo. Prefacio de la Santa Cruz.\nOficio: Sin Te Deum. II 
+ Vísperas de Miércoles Santo\, con conmemoración de Jueves Santo — M
+ isa vespertina de la Cena del Señor (I Vísperas).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-03-25@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Jueves Santo — Misa vespertina de la Cena del Señor
+DESCRIPTION:I clase · Blanco · AYUNO\, ABS. PARCIAL\, PENITENCIA\nMisa:
+  Gloria. Sin Credo. Prefacio de la Santa Cruz.\nOficio: Sin Te Deum. No 
+ se rezan Vísperas (quedan suplidas por la Misa vespertina de la Cena de
+ l Señor).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-03-26@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Viernes Santo — Pasión y Muerte de Nuestro Señor
+DESCRIPTION:I clase · Negro · AYUNO\, ABS. COMPLETA\, PENITENCIA\nMisa:
+  Sin Gloria. Sin Credo. —.\nOficio: Sin Te Deum. No se rezan Vísperas
+  (quedan suplidas por la Acción litúrgica de la tarde).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-03-27@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Sábado Santo — Vigilia Pascual
+DESCRIPTION:I clase · Morado · AYUNO\, ABS. COMPLETA\, PENITENCIA\nMisa
+ : Gloria. Sin Credo. Prefacio de Pascua.\nOficio: Sin Te Deum. No se rez
+ an Vísperas (quedan suplidas por la Vigilia Pascual).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-03-28@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Domingo de Pascua de Resurrección
+DESCRIPTION:I clase · Blanco · PRECEPTO\nMisa: Gloria. Credo. Prefacio 
+ de Pascua.\nOficio: Te Deum. II Vísperas de Domingo de Pascua de Resurr
+ ección\, con conmemoración de Lunes de Pascua (I Vísperas).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-03-29@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Lunes de Pascua
+DESCRIPTION:I clase · Blanco\nMisa: Gloria. Credo. Prefacio de Pascua.\n
+ Oficio: Te Deum. II Vísperas de Lunes de Pascua\, con conmemoración de
+  Martes de Pascua (I Vísperas).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-03-30@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:Martes de Pascua
+DESCRIPTION:I clase · Blanco\nMisa: Gloria. Credo. Prefacio de Pascua.\n
+ Oficio: Te Deum. II Vísperas de Martes de Pascua\, con conmemoración d
+ e Miércoles de la Octava de Pascua (I Vísperas).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-03-31@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Miércoles de la Octava de Pascua
+DESCRIPTION:I clase · Blanco\nMisa: Gloria. Credo. Prefacio de Pascua.\n
+ Oficio: Te Deum. II Vísperas de Miércoles de la Octava de Pascua\, con
+  conmemoración de Jueves de la Octava de Pascua (I Vísperas).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-04-01@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Jueves de la Octava de Pascua
+DESCRIPTION:I clase · Blanco\nMisa: Gloria. Credo. Prefacio de Pascua.\n
+ Oficio: Te Deum. II Vísperas de Jueves de la Octava de Pascua\, con con
+ memoración de Viernes de la Octava de Pascua (I Vísperas).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-04-02@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Viernes de la Octava de Pascua
+DESCRIPTION:I clase · Blanco\nMisa: Gloria. Credo. Prefacio de Pascua.\n
+ Oficio: Te Deum. II Vísperas de Viernes de la Octava de Pascua\, con co
+ nmemoración de Sábado in albis (I Vísperas).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-04-03@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Sábado in albis
+DESCRIPTION:I clase · Blanco\nMisa: Gloria. Credo. Prefacio de Pascua.\n
+ Oficio: Te Deum. II Vísperas de Sábado in albis\, con conmemoración d
+ e Domingo in albis — Primer Domingo después de Pascua (I Vísperas).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-04-04@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Domingo in albis — Primer Domingo después de Pascua
+DESCRIPTION:I clase · Blanco · PRECEPTO\nMisa: Gloria. Credo. Prefacio 
+ de Pascua.\nOficio: Te Deum. II Vísperas de Domingo in albis — Primer
+  Domingo después de Pascua\, con conmemoración de Anunciación de la S
+ antísima Virgen María (I Vísperas).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-04-05@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:Anunciación de la Santísima Virgen María (trasladada del 25 de
+  marzo)
+DESCRIPTION:I clase · Blanco\nMisa: Gloria. Credo. Prefacio de la Santí
+ sima Virgen (Et te in Annuntiatione).\nOficio: Te Deum. II Vísperas de 
+ Anunciación de la Santísima Virgen María.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-04-06@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Feria de Pascua
+DESCRIPTION:IV clase · Blanco\nMisa: Sin Gloria. Sin Credo. Prefacio de 
+ Pascua.\nOficio: Sin Te Deum. Vísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-04-07@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:Feria de Pascua
+DESCRIPTION:IV clase · Blanco\nMisa: Sin Gloria. Sin Credo. Prefacio de 
+ Pascua.\nOficio: Sin Te Deum. Vísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-04-08@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:Feria de Pascua
+DESCRIPTION:IV clase · Blanco\nMisa: Sin Gloria. Sin Credo. Prefacio de 
+ Pascua.\nOficio: Sin Te Deum. Vísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-04-09@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:Feria de Pascua
+DESCRIPTION:IV clase · Blanco · ABS. COMPLETA\, PENITENCIA\nMisa: Sin G
+ loria. Sin Credo. Prefacio de Pascua.\nOficio: Sin Te Deum. Vísperas de
+  la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-04-10@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Santa María en sábado
+DESCRIPTION:IV clase · Blanco\nMisa: Gloria. Sin Credo. Prefacio de la S
+ antísima Virgen (Et te in veneratione).\nOficio: Te Deum. I Vísperas d
+ e Segundo Domingo después de Pascua.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-04-11@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Segundo Domingo después de Pascua
+DESCRIPTION:II clase · Blanco · PRECEPTO\nMisa: Gloria. Credo. Prefacio
+  de Pascua.\nOficio: Te Deum. II Vísperas de Segundo Domingo después d
+ e Pascua.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-04-12@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:Feria de Pascua
+DESCRIPTION:IV clase · Blanco\nMisa: Sin Gloria. Sin Credo. Prefacio de 
+ Pascua.\nOficio: Sin Te Deum. Vísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-04-13@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:San Hermenegildo\, Mártir
+DESCRIPTION:III clase · Rojo\nMisa: Gloria. Sin Credo. Prefacio Común.\
+ nOficio: Te Deum. II Vísperas de San Hermenegildo\, Mártir.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-04-14@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:San Justino\, Mártir
+DESCRIPTION:III clase · Rojo\nConmemoraciones: Santos Tiburcio\, Valeria
+ no y Máximo\, Mártires.\nMisa: Gloria. Sin Credo. Prefacio Común.\nOf
+ icio: Te Deum. II Vísperas de San Justino\, Mártir.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-04-15@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Feria de Pascua
+DESCRIPTION:IV clase · Blanco\nMisa: Sin Gloria. Sin Credo. Prefacio de 
+ Pascua.\nOficio: Sin Te Deum. Vísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-04-16@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:Feria de Pascua
+DESCRIPTION:IV clase · Blanco · ABS. COMPLETA\, PENITENCIA\nMisa: Sin G
+ loria. Sin Credo. Prefacio de Pascua.\nOficio: Sin Te Deum. Vísperas de
+  la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-04-17@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Santa María en sábado
+DESCRIPTION:IV clase · Blanco\nConmemoraciones: San Aniceto\, Papa y Má
+ rtir.\nMisa: Gloria. Sin Credo. Prefacio de la Santísima Virgen (Et te 
+ in veneratione).\nOficio: Te Deum. I Vísperas de Tercer Domingo despué
+ s de Pascua.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-04-18@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Tercer Domingo después de Pascua
+DESCRIPTION:II clase · Blanco · PRECEPTO\nMisa: Gloria. Credo. Prefacio
+  de Pascua.\nOficio: Te Deum. II Vísperas de Tercer Domingo después de
+  Pascua.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-04-19@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:Feria de Pascua
+DESCRIPTION:IV clase · Blanco\nMisa: Sin Gloria. Sin Credo. Prefacio de 
+ Pascua.\nOficio: Sin Te Deum. Vísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-04-20@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Feria de Pascua
+DESCRIPTION:IV clase · Blanco\nMisa: Sin Gloria. Sin Credo. Prefacio de 
+ Pascua.\nOficio: Sin Te Deum. Vísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-04-21@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:San Anselmo\, Obispo\, Confesor y Doctor de la Iglesia
+DESCRIPTION:III clase · Blanco\nMisa: Gloria. Credo. Prefacio Común.\nO
+ ficio: Te Deum. II Vísperas de San Anselmo\, Obispo\, Confesor y Doctor
+  de la Iglesia.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-04-22@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:Santos Sotero y Cayo\, Papas y Mártires
+DESCRIPTION:III clase · Rojo\nMisa: Gloria. Sin Credo. Prefacio Común.\
+ nOficio: Te Deum. II Vísperas de Santos Sotero y Cayo\, Papas y Mártir
+ es.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-04-23@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:Feria de Pascua
+DESCRIPTION:IV clase · Blanco · ABS. COMPLETA\, PENITENCIA\nConmemoraci
+ ones: San Jorge\, Mártir.\nMisa: Sin Gloria. Sin Credo. Prefacio de Pas
+ cua.\nOficio: Sin Te Deum. Vísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-04-24@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:San Fidel de Sigmaringa\, Mártir
+DESCRIPTION:III clase · Rojo\nMisa: Gloria. Sin Credo. Prefacio Común.\
+ nOficio: Te Deum. I Vísperas de Cuarto Domingo después de Pascua.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-04-25@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Cuarto Domingo después de Pascua
+DESCRIPTION:II clase · Blanco · PRECEPTO\nConmemoraciones: San Marcos\,
+  Evangelista.\nMisa: Gloria. Credo. Prefacio de Pascua.\nOficio: Te Deum
+ . II Vísperas de Cuarto Domingo después de Pascua.\nLetanías Mayores 
+ (San Marcos).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-04-26@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:Santos Cleto y Marcelino\, Papas y Mártires
+DESCRIPTION:III clase · Rojo\nMisa: Gloria. Sin Credo. Prefacio Común.\
+ nOficio: Te Deum. II Vísperas de Santos Cleto y Marcelino\, Papas y Má
+ rtires.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-04-27@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:San Pedro Canisio\, Confesor y Doctor de la Iglesia
+DESCRIPTION:III clase · Blanco\nMisa: Gloria. Credo. Prefacio Común.\nO
+ ficio: Te Deum. II Vísperas de San Pedro Canisio\, Confesor y Doctor de
+  la Iglesia.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-04-28@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:San Pablo de la Cruz\, Confesor
+DESCRIPTION:III clase · Blanco\nConmemoraciones: San Vital\, Mártir.\nM
+ isa: Gloria. Sin Credo. Prefacio Común.\nOficio: Te Deum. II Vísperas 
+ de San Pablo de la Cruz\, Confesor.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-04-29@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:San Pedro de Verona\, Mártir
+DESCRIPTION:III clase · Rojo\nMisa: Gloria. Sin Credo. Prefacio Común.\
+ nOficio: Te Deum. II Vísperas de San Pedro de Verona\, Mártir.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-04-30@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Santa Catalina de Siena\, Virgen
+DESCRIPTION:III clase · Blanco · ABS. COMPLETA\, PENITENCIA\nMisa: Glor
+ ia. Sin Credo. Prefacio Común.\nOficio: Te Deum. I Vísperas de San Jos
+ é Obrero.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-05-01@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:San José Obrero\, Esposo de la Santísima Virgen María\, Confes
+ or
+DESCRIPTION:I clase · Blanco\nMisa: Gloria. Credo. Prefacio de San José
+ .\nOficio: Te Deum. II Vísperas de San José Obrero\, con conmemoració
+ n de Quinto Domingo después de Pascua (I Vísperas).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-05-02@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Quinto Domingo después de Pascua
+DESCRIPTION:II clase · Blanco · PRECEPTO\nMisa: Gloria. Credo. Prefacio
+  de Pascua.\nOficio: Te Deum. II Vísperas de Quinto Domingo después de
+  Pascua\, con conmemoración de Invención de la Santa Cruz (I Vísperas
+ ).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-05-03@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:Invención de la Santa Cruz
+DESCRIPTION:II clase · Rojo\nMisa: Gloria. Credo. Prefacio de la Santa C
+ ruz.\nOficio: Te Deum. II Vísperas de Invención de la Santa Cruz.\nLet
+ anías Menores (Rogativas) antes de la Ascensión.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-05-04@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:Santa Mónica\, Viuda
+DESCRIPTION:III clase · Blanco\nMisa: Gloria. Sin Credo. Prefacio Común
+ .\nOficio: Te Deum. II Vísperas de Santa Mónica\, Viuda.\nLetanías Me
+ nores (Rogativas) antes de la Ascensión.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-05-05@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Vigilia de la Ascensión
+DESCRIPTION:II clase · Morado\nConmemoraciones: San Pío V\, Papa y Conf
+ esor.\nMisa: Sin Gloria. Sin Credo. Prefacio Común.\nOficio: Sin Te Deu
+ m. I Vísperas de Ascensión de Nuestro Señor Jesucristo\, con conmemor
+ ación de Vigilia de la Ascensión.\nLetanías Menores (Rogativas) antes
+  de la Ascensión.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-05-06@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:Ascensión de Nuestro Señor Jesucristo
+DESCRIPTION:I clase · Blanco\nMisa: Gloria. Credo. Prefacio de la Ascens
+ ión.\nOficio: Te Deum. II Vísperas de Ascensión de Nuestro Señor Jes
+ ucristo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-05-07@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:San Estanislao\, Obispo y Mártir
+DESCRIPTION:III clase · Rojo · ABS. COMPLETA\, PENITENCIA\nMisa: Gloria
+ . Sin Credo. Prefacio Común.\nOficio: Te Deum. II Vísperas de San Esta
+ nislao\, Obispo y Mártir.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-05-08@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Aparición de San Miguel Arcángel
+DESCRIPTION:III clase · Blanco\nMisa: Gloria. Sin Credo. Prefacio Común
+ .\nOficio: Te Deum. I Vísperas de Domingo después de la Ascensión.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-05-09@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Domingo después de la Ascensión
+DESCRIPTION:II clase · Blanco · PRECEPTO\nMisa: Gloria. Credo. Prefacio
+  de la Ascensión.\nOficio: Te Deum. II Vísperas de Domingo después de
+  la Ascensión.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-05-10@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:San Antonino\, Obispo y Confesor
+DESCRIPTION:III clase · Blanco\nConmemoraciones: Santos Gordiano y Epím
+ aco\, Mártires.\nMisa: Gloria. Sin Credo. Prefacio Común.\nOficio: Te 
+ Deum. II Vísperas de San Antonino\, Obispo y Confesor.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-05-11@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:Santos Felipe y Santiago\, Apóstoles
+DESCRIPTION:II clase · Rojo\nMisa: Gloria. Credo. Prefacio de los Apóst
+ oles.\nOficio: Te Deum. II Vísperas de Santos Felipe y Santiago\, Após
+ toles.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-05-12@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:Santos Nereo\, Aquiles y Pancracio\, Mártires\, y Santa Domitila
+ \, Virgen
+DESCRIPTION:III clase · Rojo\nMisa: Gloria. Sin Credo. Prefacio Común.\
+ nOficio: Te Deum. II Vísperas de Santos Nereo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-05-13@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:San Roberto Belarmino\, Obispo\, Confesor y Doctor de la Iglesia
+DESCRIPTION:III clase · Blanco\nMisa: Gloria. Credo. Prefacio de la Asce
+ nsión.\nOficio: Te Deum. II Vísperas de San Roberto Belarmino.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-05-14@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:Feria de Pascua
+DESCRIPTION:IV clase · Blanco · ABS. COMPLETA\, PENITENCIA\nConmemoraci
+ ones: San Bonifacio\, Mártir.\nMisa: Sin Gloria. Sin Credo. Prefacio de
+  la Ascensión.\nOficio: Sin Te Deum. I Vísperas de Vigilia de Pentecos
+ tés.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-05-15@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Vigilia de Pentecostés
+DESCRIPTION:I clase · Rojo · AYUNO\, ABS. PARCIAL\nMisa: Gloria. Sin Cr
+ edo. Prefacio del Espíritu Santo.\nOficio: Te Deum. I Vísperas de Domi
+ ngo de Pentecostés\, con conmemoración de Vigilia de Pentecostés.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-05-16@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Domingo de Pentecostés
+DESCRIPTION:I clase · Rojo · PRECEPTO\nMisa: Gloria. Credo. Prefacio de
+ l Espíritu Santo.\nOficio: Te Deum. II Vísperas de Domingo de Pentecos
+ tés\, con conmemoración de Lunes de Pentecostés (I Vísperas).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-05-17@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Lunes de Pentecostés
+DESCRIPTION:I clase · Rojo\nMisa: Gloria. Credo. Prefacio del Espíritu 
+ Santo.\nOficio: Te Deum. II Vísperas de Lunes de Pentecostés\, con con
+ memoración de Martes de Pentecostés (I Vísperas).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-05-18@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:Martes de Pentecostés
+DESCRIPTION:I clase · Rojo\nMisa: Gloria. Credo. Prefacio del Espíritu 
+ Santo.\nOficio: Te Deum. II Vísperas de Martes de Pentecostés\, con co
+ nmemoración de Miércoles de Témporas de Pentecostés (I Vísperas).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-05-19@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:Miércoles de Témporas de Pentecostés
+DESCRIPTION:I clase · Rojo · AYUNO\, ABS. PARCIAL\nMisa: Gloria. Credo.
+  Prefacio del Espíritu Santo.\nOficio: Te Deum. II Vísperas de Miérco
+ les de Témporas de Pentecostés\, con conmemoración de Jueves de la Oc
+ tava de Pentecostés (I Vísperas).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-05-20@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Jueves de la Octava de Pentecostés
+DESCRIPTION:I clase · Rojo\nMisa: Gloria. Credo. Prefacio del Espíritu 
+ Santo.\nOficio: Te Deum. II Vísperas de Jueves de la Octava de Pentecos
+ tés\, con conmemoración de Viernes de Témporas de Pentecostés (I Ví
+ speras).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-05-21@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:Viernes de Témporas de Pentecostés
+DESCRIPTION:I clase · Rojo · AYUNO\, ABS. COMPLETA\, PENITENCIA\nMisa: 
+ Gloria. Credo. Prefacio del Espíritu Santo.\nOficio: Te Deum. II Víspe
+ ras de Viernes de Témporas de Pentecostés\, con conmemoración de Sáb
+ ado de Témporas de Pentecostés (I Vísperas).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-05-22@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Sábado de Témporas de Pentecostés
+DESCRIPTION:I clase · Rojo · AYUNO\, ABS. PARCIAL\nMisa: Gloria. Credo.
+  Prefacio del Espíritu Santo.\nOficio: Te Deum. II Vísperas de Sábado
+  de Témporas de Pentecostés\, con conmemoración de Fiesta de la Sant
+ ísima Trinidad (I Vísperas).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-05-23@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Fiesta de la Santísima Trinidad
+DESCRIPTION:I clase · Blanco · PRECEPTO\nMisa: Gloria. Credo. Prefacio 
+ de la Santísima Trinidad.\nOficio: Te Deum. II Vísperas de Fiesta de l
+ a Santísima Trinidad.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-05-24@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+SUMMARY:Feria de después de Pentecostés
+DESCRIPTION:IV clase · Verde\nConmemoraciones: Santa María Auxilio de l
+ os Cristianos.\nMisa: Sin Gloria. Sin Credo. Prefacio Común.\nOficio: S
+ in Te Deum. Vísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-05-25@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:San Gregorio VII\, Papa y Confesor
+DESCRIPTION:III clase · Blanco\nConmemoraciones: San Urbano I\, Papa y M
+ ártir.\nMisa: Gloria. Sin Credo. Prefacio Común.\nOficio: Te Deum. II 
+ Vísperas de San Gregorio VII\, Papa y Confesor.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-05-26@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:San Felipe Neri\, Confesor
+DESCRIPTION:III clase · Blanco\nConmemoraciones: San Eleuterio\, Papa y 
+ Mártir.\nMisa: Gloria. Sin Credo. Prefacio Común.\nOficio: Te Deum. I 
+ Vísperas de Santísimo Corpus Christi.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-05-27@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Santísimo Corpus Christi
+DESCRIPTION:I clase · Blanco\nMisa: Gloria. Credo. Prefacio Común.\nOfi
+ cio: Te Deum. II Vísperas de Santísimo Corpus Christi.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-05-28@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:San Agustín de Canterbury\, Obispo y Confesor
+DESCRIPTION:III clase · Blanco · ABS. COMPLETA\, PENITENCIA\nMisa: Glor
+ ia. Sin Credo. Prefacio Común.\nOficio: Te Deum. II Vísperas de San Ag
+ ustín de Canterbury\, Obispo y Confesor.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-05-29@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:Santa María Magdalena de Pazzi\, Virgen
+DESCRIPTION:III clase · Blanco\nMisa: Gloria. Sin Credo. Prefacio Común
+ .\nOficio: Te Deum. I Vísperas de Segundo Domingo después de Pentecost
+ és.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-05-30@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:Segundo Domingo después de Pentecostés
+DESCRIPTION:II clase · Verde · PRECEPTO\nMisa: Gloria. Credo. Prefacio 
+ de la Santísima Trinidad.\nOficio: Te Deum. II Vísperas de Segundo Dom
+ ingo después de Pentecostés.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-05-31@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:La Santísima Virgen María Reina
+DESCRIPTION:II clase · Blanco\nConmemoraciones: Santa Petronila\, Virgen
+ .\nMisa: Gloria. Credo. Prefacio de la Santísima Virgen (Et te in festi
+ vitate).\nOficio: Te Deum. II Vísperas de La Santísima Virgen María R
+ eina.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-06-01@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Santa Ángela de Mérici\, Virgen
+DESCRIPTION:III clase · Blanco\nMisa: Gloria. Sin Credo. Prefacio Común
+ .\nOficio: Te Deum. II Vísperas de Santa Ángela de Mérici\, Virgen.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-06-02@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:Feria de después de Pentecostés
+DESCRIPTION:IV clase · Verde\nConmemoraciones: Santos Marcelino\, Pedro 
+ y Erasmo\, Mártires.\nMisa: Sin Gloria. Sin Credo. Prefacio Común.\nOf
+ icio: Sin Te Deum. Vísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-06-03@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:Feria de después de Pentecostés
+DESCRIPTION:IV clase · Verde\nMisa: Sin Gloria. Sin Credo. Prefacio Com
+ ún.\nOficio: Sin Te Deum. I Vísperas de Fiesta del Sacratísimo Coraz
+ ón de Jesús.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-06-04@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:Fiesta del Sacratísimo Corazón de Jesús
+DESCRIPTION:I clase · Blanco · ABS. COMPLETA\, PENITENCIA\nMisa: Gloria
+ . Credo. Prefacio del Sagrado Corazón.\nOficio: Te Deum. II Vísperas d
+ e Fiesta del Sacratísimo Corazón de Jesús.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-06-05@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:San Bonifacio\, Obispo y Mártir
+DESCRIPTION:III clase · Rojo\nMisa: Gloria. Sin Credo. Prefacio Común.\
+ nOficio: Te Deum. I Vísperas de Tercer Domingo después de Pentecostés
+ .
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-06-06@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Tercer Domingo después de Pentecostés
+DESCRIPTION:II clase · Verde · PRECEPTO\nMisa: Gloria. Credo. Prefacio 
+ de la Santísima Trinidad.\nOficio: Te Deum. II Vísperas de Tercer Domi
+ ngo después de Pentecostés.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-06-07@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+SUMMARY:Feria de después de Pentecostés
+DESCRIPTION:IV clase · Verde\nMisa: Sin Gloria. Sin Credo. Prefacio Com
+ ún.\nOficio: Sin Te Deum. Vísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-06-08@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:Feria de después de Pentecostés
+DESCRIPTION:IV clase · Verde\nMisa: Sin Gloria. Sin Credo. Prefacio Com
+ ún.\nOficio: Sin Te Deum. Vísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-06-09@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:Feria de después de Pentecostés
+DESCRIPTION:IV clase · Verde\nConmemoraciones: Santos Primo y Feliciano\
+ , Mártires.\nMisa: Sin Gloria. Sin Credo. Prefacio Común.\nOficio: Sin
+  Te Deum. Vísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-06-10@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:Santa Margarita\, Reina y Viuda
+DESCRIPTION:III clase · Blanco\nMisa: Gloria. Sin Credo. Prefacio Común
+ .\nOficio: Te Deum. II Vísperas de Santa Margarita\, Reina y Viuda.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-06-11@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:San Bernabé\, Apóstol
+DESCRIPTION:III clase · Rojo · ABS. COMPLETA\, PENITENCIA\nMisa: Gloria
+ . Sin Credo. Prefacio de los Apóstoles.\nOficio: Te Deum. II Vísperas 
+ de San Bernabé\, Apóstol.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-06-12@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:San Juan de Sahagún\, Confesor
+DESCRIPTION:III clase · Blanco\nConmemoraciones: Santos Basilides\, Ciri
+ no\, Nabor y Nazario\, Mártires.\nMisa: Gloria. Sin Credo. Prefacio Com
+ ún.\nOficio: Te Deum. I Vísperas de Cuarto Domingo después de Penteco
+ stés.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-06-13@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:Cuarto Domingo después de Pentecostés
+DESCRIPTION:II clase · Verde · PRECEPTO\nMisa: Gloria. Credo. Prefacio 
+ de la Santísima Trinidad.\nOficio: Te Deum. II Vísperas de Cuarto Domi
+ ngo después de Pentecostés.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-06-14@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:San Basilio Magno\, Obispo\, Confesor y Doctor de la Iglesia
+DESCRIPTION:III clase · Blanco\nMisa: Gloria. Credo. Prefacio Común.\nO
+ ficio: Te Deum. II Vísperas de San Basilio Magno\, Obispo\, Confesor y 
+ Doctor de la Iglesia.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-06-15@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Feria de después de Pentecostés
+DESCRIPTION:IV clase · Verde\nConmemoraciones: Santos Vito\, Modesto y C
+ rescencia\, Mártires.\nMisa: Sin Gloria. Sin Credo. Prefacio Común.\nO
+ ficio: Sin Te Deum. Vísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-06-16@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:Feria de después de Pentecostés
+DESCRIPTION:IV clase · Verde\nMisa: Sin Gloria. Sin Credo. Prefacio Com
+ ún.\nOficio: Sin Te Deum. Vísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-06-17@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:San Gregorio Barbarigo\, Obispo y Confesor
+DESCRIPTION:III clase · Blanco\nMisa: Gloria. Sin Credo. Prefacio Común
+ .\nOficio: Te Deum. II Vísperas de San Gregorio Barbarigo\, Obispo y Co
+ nfesor.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-06-18@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:San Efrén de Siria\, Diácono\, Confesor y Doctor de la Iglesia
+DESCRIPTION:III clase · Blanco · ABS. COMPLETA\, PENITENCIA\nConmemorac
+ iones: Santos Marcos y Marceliano\, Mártires.\nMisa: Gloria. Credo. Pre
+ facio Común.\nOficio: Te Deum. II Vísperas de San Efrén de Siria\, Di
+ ácono\, Confesor y Doctor de la Iglesia.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-06-19@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:Santa Juliana de Falconieri\, Virgen
+DESCRIPTION:III clase · Blanco\nConmemoraciones: Santos Gervasio y Prota
+ sio\, Mártires.\nMisa: Gloria. Sin Credo. Prefacio Común.\nOficio: Te 
+ Deum. I Vísperas de Quinto Domingo después de Pentecostés.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-06-20@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Quinto Domingo después de Pentecostés
+DESCRIPTION:II clase · Verde · PRECEPTO\nConmemoraciones: San Silverio\
+ , Papa y Mártir.\nMisa: Gloria. Credo. Prefacio de la Santísima Trinid
+ ad.\nOficio: Te Deum. II Vísperas de Quinto Domingo después de Penteco
+ stés.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-06-21@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:San Luis Gonzaga\, Confesor
+DESCRIPTION:III clase · Blanco\nMisa: Gloria. Sin Credo. Prefacio Común
+ .\nOficio: Te Deum. II Vísperas de San Luis Gonzaga\, Confesor.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-06-22@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+SUMMARY:San Paulino de Nola\, Obispo y Confesor
+DESCRIPTION:III clase · Blanco\nMisa: Gloria. Sin Credo. Prefacio Común
+ .\nOficio: Te Deum. II Vísperas de San Paulino de Nola\, Obispo y Confe
+ sor.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-06-23@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+SUMMARY:Vigilia de la Natividad de San Juan Bautista
+DESCRIPTION:II clase · Morado\nMisa: Sin Gloria. Sin Credo. Prefacio Com
+ ún.\nOficio: Sin Te Deum. I Vísperas de Natividad de San Juan Bautista
+ \, con conmemoración de Vigilia de la Natividad de San Juan Bautista.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-06-24@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:Natividad de San Juan Bautista
+DESCRIPTION:I clase · Blanco\nMisa: Gloria. Credo. Prefacio Común.\nOfi
+ cio: Te Deum. II Vísperas de Natividad de San Juan Bautista.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-06-25@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:San Guillermo\, Abad
+DESCRIPTION:III clase · Blanco · ABS. COMPLETA\, PENITENCIA\nMisa: Glor
+ ia. Sin Credo. Prefacio Común.\nOficio: Te Deum. II Vísperas de San Gu
+ illermo\, Abad.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-06-26@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:Santos Juan y Pablo\, Mártires
+DESCRIPTION:III clase · Rojo\nMisa: Gloria. Sin Credo. Prefacio Común.\
+ nOficio: Te Deum. I Vísperas de Sexto Domingo después de Pentecostés.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-06-27@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:Sexto Domingo después de Pentecostés
+DESCRIPTION:II clase · Verde · PRECEPTO\nMisa: Gloria. Credo. Prefacio 
+ de la Santísima Trinidad.\nOficio: Te Deum. II Vísperas de Sexto Domin
+ go después de Pentecostés.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-06-28@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:Vigilia de los Santos Pedro y Pablo\, Apóstoles
+DESCRIPTION:II clase · Morado\nMisa: Sin Gloria. Sin Credo. Prefacio Com
+ ún.\nOficio: Sin Te Deum. I Vísperas de Santos Pedro y Pablo\, Apósto
+ les\, con conmemoración de Vigilia de los Santos Pedro y Pablo\, Apóst
+ oles.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-06-29@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+SUMMARY:Santos Pedro y Pablo\, Apóstoles
+DESCRIPTION:I clase · Rojo\nMisa: Gloria. Credo. Prefacio de los Apósto
+ les.\nOficio: Te Deum. II Vísperas de Santos Pedro y Pablo\, Apóstoles
+ .
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-06-30@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Conmemoración de San Pablo Apóstol
+DESCRIPTION:III clase · Rojo\nConmemoraciones: San Pedro Apóstol.\nMisa
+ : Gloria. Sin Credo. Prefacio de los Apóstoles.\nOficio: Te Deum. I Ví
+ speras de Preciosísima Sangre de Nuestro Señor Jesucristo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-07-01@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Preciosísima Sangre de Nuestro Señor Jesucristo
+DESCRIPTION:I clase · Rojo\nMisa: Gloria. Credo. Prefacio de la Santa Cr
+ uz.\nOficio: Te Deum. II Vísperas de Preciosísima Sangre de Nuestro Se
+ ñor Jesucristo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-07-02@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+SUMMARY:Visitación de la Santísima Virgen María
+DESCRIPTION:II clase · Blanco · ABS. COMPLETA\, PENITENCIA\nConmemoraci
+ ones: Santos Proceso y Martiniano\, Mártires.\nMisa: Gloria. Credo. Pre
+ facio de la Santísima Virgen (Et te in festivitate).\nOficio: Te Deum. 
+ II Vísperas de Visitación de la Santísima Virgen María.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-07-03@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:San Ireneo\, Obispo y Mártir
+DESCRIPTION:III clase · Rojo\nMisa: Gloria. Sin Credo. Prefacio Común.\
+ nOficio: Te Deum. I Vísperas de Séptimo Domingo después de Pentecost
+ és.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-07-04@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:Séptimo Domingo después de Pentecostés
+DESCRIPTION:II clase · Verde · PRECEPTO\nConmemoraciones: Santísima Vi
+ rgen María\, Refugio de los Pecadores.\nMisa: Gloria. Credo. Prefacio d
+ e la Santísima Trinidad.\nOficio: Te Deum. II Vísperas de Séptimo Dom
+ ingo después de Pentecostés.\nConmemoración particular\; se reza en e
+ l domingo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-07-05@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:San Antonio María Zacarías\, Confesor
+DESCRIPTION:III clase · Blanco\nMisa: Gloria. Sin Credo. Prefacio Común
+ .\nOficio: Te Deum. II Vísperas de San Antonio María Zacarías\, Confe
+ sor.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-07-06@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
+SUMMARY:Feria de después de Pentecostés
+DESCRIPTION:IV clase · Verde\nMisa: Sin Gloria. Sin Credo. Prefacio Com
+ ún.\nOficio: Sin Te Deum. Vísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-07-07@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+SUMMARY:Santos Cirilo y Metodio\, Obispos y Confesores
+DESCRIPTION:III clase · Blanco\nMisa: Gloria. Sin Credo. Prefacio Común
+ .\nOficio: Te Deum. II Vísperas de Santos Cirilo y Metodio\, Obispos y 
+ Confesores.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-07-08@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270709
+SUMMARY:Santa Isabel\, Reina y Viuda
+DESCRIPTION:III clase · Blanco\nMisa: Gloria. Sin Credo. Prefacio Común
+ .\nOficio: Te Deum. II Vísperas de Santa Isabel\, Reina y Viuda.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-07-09@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270710
+SUMMARY:Feria de después de Pentecostés
+DESCRIPTION:IV clase · Verde · ABS. COMPLETA\, PENITENCIA\nMisa: Sin Gl
+ oria. Sin Credo. Prefacio Común.\nOficio: Sin Te Deum. Vísperas de la 
+ feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-07-10@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:Los Siete Hermanos Mártires\, y Santas Rufina y Segunda\, Vírge
+ nes y Mártires
+DESCRIPTION:III clase · Rojo\nMisa: Gloria. Sin Credo. Prefacio Común.\
+ nOficio: Te Deum. I Vísperas de Octavo Domingo después de Pentecostés
+ .
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-07-11@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:Octavo Domingo después de Pentecostés
+DESCRIPTION:II clase · Verde · PRECEPTO\nConmemoraciones: San Pío I\, 
+ Papa y Mártir.\nMisa: Gloria. Credo. Prefacio de la Santísima Trinidad
+ .\nOficio: Te Deum. II Vísperas de Octavo Domingo después de Pentecost
+ és.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-07-12@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270713
+SUMMARY:San Juan Gualberto\, Abad
+DESCRIPTION:III clase · Blanco\nConmemoraciones: Santos Nabor y Félix\,
+  Mártires.\nMisa: Gloria. Sin Credo. Prefacio Común.\nOficio: Te Deum.
+  II Vísperas de San Juan Gualberto\, Abad.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-07-13@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270714
+SUMMARY:Feria de después de Pentecostés
+DESCRIPTION:IV clase · Verde\nMisa: Sin Gloria. Sin Credo. Prefacio Com
+ ún.\nOficio: Sin Te Deum. Vísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-07-14@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:San Buenaventura\, Obispo\, Confesor y Doctor de la Iglesia
+DESCRIPTION:III clase · Blanco\nMisa: Gloria. Credo. Prefacio Común.\nO
+ ficio: Te Deum. II Vísperas de San Buenaventura\, Obispo\, Confesor y D
+ octor de la Iglesia.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-07-15@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:San Enrique II\, Emperador y Confesor
+DESCRIPTION:III clase · Blanco\nMisa: Gloria. Sin Credo. Prefacio Común
+ .\nOficio: Te Deum. II Vísperas de San Enrique II\, Emperador y Confeso
+ r.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-07-16@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270717
+SUMMARY:Feria de después de Pentecostés
+DESCRIPTION:IV clase · Verde · ABS. COMPLETA\, PENITENCIA\nConmemoracio
+ nes: Nuestra Señora del Monte Carmelo.\nMisa: Sin Gloria. Sin Credo. Pr
+ efacio Común.\nOficio: Sin Te Deum. Vísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-07-17@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:Santa María en sábado
+DESCRIPTION:IV clase · Blanco\nConmemoraciones: San Alejo\, Confesor.\nM
+ isa: Gloria. Sin Credo. Prefacio de la Santísima Virgen (Et te in vener
+ atione).\nOficio: Te Deum. I Vísperas de Noveno Domingo después de Pen
+ tecostés.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-07-18@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:Noveno Domingo después de Pentecostés
+DESCRIPTION:II clase · Verde · PRECEPTO\nMisa: Gloria. Credo. Prefacio 
+ de la Santísima Trinidad.\nOficio: Te Deum. II Vísperas de Noveno Domi
+ ngo después de Pentecostés.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-07-19@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+SUMMARY:San Vicente de Paúl\, Confesor
+DESCRIPTION:III clase · Blanco\nMisa: Gloria. Sin Credo. Prefacio Común
+ .\nOficio: Te Deum. II Vísperas de San Vicente de Paúl\, Confesor.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-07-20@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:San Jerónimo Emiliani\, Confesor
+DESCRIPTION:III clase · Blanco\nConmemoraciones: Santa Margarita\, Virge
+ n y Mártir.\nMisa: Gloria. Sin Credo. Prefacio Común.\nOficio: Te Deum
+ . II Vísperas de San Jerónimo Emiliani\, Confesor.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-07-21@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270722
+SUMMARY:San Lorenzo de Brindisi\, Confesor y Doctor de la Iglesia
+DESCRIPTION:III clase · Blanco\nConmemoraciones: Santa Práxedes\, Virge
+ n.\nMisa: Gloria. Credo. Prefacio Común.\nOficio: Te Deum. II Vísperas
+  de San Lorenzo de Brindisi\, Confesor y Doctor de la Iglesia.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-07-22@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:Santa María Magdalena\, Penitente
+DESCRIPTION:III clase · Blanco\nMisa: Gloria. Sin Credo. Prefacio Común
+ .\nOficio: Te Deum. II Vísperas de Santa María Magdalena\, Penitente.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-07-23@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:San Apolinar\, Obispo y Mártir
+DESCRIPTION:III clase · Rojo · ABS. COMPLETA\, PENITENCIA\nConmemoracio
+ nes: San Liborio\, Obispo y Confesor.\nMisa: Gloria. Sin Credo. Prefacio
+  Común.\nOficio: Te Deum. II Vísperas de San Apolinar\, Obispo y Márt
+ ir.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-07-24@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+SUMMARY:Santa María en sábado
+DESCRIPTION:IV clase · Blanco\nConmemoraciones: Santa Cristina\, Virgen 
+ y Mártir.\nMisa: Gloria. Sin Credo. Prefacio de la Santísima Virgen (E
+ t te in veneratione).\nOficio: Te Deum. I Vísperas de Santiago Apóstol
+ \, Patrono de España.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-07-25@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:Santiago Apóstol\, Patrono de España
+DESCRIPTION:I clase · Rojo · PRECEPTO\nConmemoraciones: Décimo Domingo
+  después de Pentecostés.\nMisa: Gloria. Credo. Prefacio de los Apósto
+ les. Misa propia Ponam in eis (Propio de España)\, no la misa universal
+  Mihi autem.\nOficio: Te Deum. II Vísperas de Santiago Apóstol\, Patro
+ no de España.\nI clase como Patrono de España. Oficio propio de Españ
+ a (como el antiguo\, omitido el verso 5 del himno de I Vísperas Tu\, be
+ lla).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-07-26@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270727
+SUMMARY:Santa Ana\, Madre de la Santísima Virgen María
+DESCRIPTION:II clase · Blanco\nMisa: Gloria. Sin Credo. Prefacio Común.
+ \nOficio: Te Deum. II Vísperas de Santa Ana\, Madre de la Santísima Vi
+ rgen María.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-07-27@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270728
+SUMMARY:Feria de después de Pentecostés
+DESCRIPTION:IV clase · Verde\nConmemoraciones: San Pantaleón\, Mártir.
+ \nMisa: Sin Gloria. Sin Credo. Prefacio Común.\nOficio: Sin Te Deum. V
+ ísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-07-28@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:Santos Nazario y Celso\, Mártires\; Víctor I\, Papa y Mártir\;
+  e Inocencio I\, Papa y Confesor
+DESCRIPTION:III clase · Rojo\nMisa: Gloria. Sin Credo. Prefacio Común.\
+ nOficio: Te Deum. II Vísperas de Santos Nazario y Celso.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-07-29@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:Santa Marta\, Virgen
+DESCRIPTION:III clase · Blanco\nConmemoraciones: Santos Félix\, Simplic
+ io\, Faustino y Beatriz\, Mártires.\nMisa: Gloria. Sin Credo. Prefacio 
+ Común.\nOficio: Te Deum. II Vísperas de Santa Marta\, Virgen.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-07-30@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:Feria de después de Pentecostés
+DESCRIPTION:IV clase · Verde · ABS. COMPLETA\, PENITENCIA\nConmemoracio
+ nes: Santos Abdón y Senén\, Mártires.\nMisa: Sin Gloria. Sin Credo. P
+ refacio Común.\nOficio: Sin Te Deum. Vísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-07-31@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:San Ignacio de Loyola\, Confesor
+DESCRIPTION:III clase · Blanco\nMisa: Gloria. Sin Credo. Prefacio Común
+ .\nOficio: Te Deum. I Vísperas de San Pedro en Cadenas.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-08-01@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:San Pedro en Cadenas
+DESCRIPTION:I clase · Blanco · PRECEPTO\nConmemoraciones: Los Siete San
+ tos Macabeos\, Mártires\; Undécimo Domingo después de Pentecostés.\n
+ Misa: Gloria. Credo. Prefacio de los Apóstoles. Misa Nunc scio vere de 
+ San Pedro en Cadenas.\nOficio: Te Deum. II Vísperas de San Pedro en Cad
+ enas.\nFiesta patronal de la FSSP.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-08-02@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:San Alfonso María de Ligorio\, Obispo\, Confesor y Doctor de la 
+ Iglesia
+DESCRIPTION:III clase · Blanco\nConmemoraciones: San Esteban I\, Papa y 
+ Mártir.\nMisa: Gloria. Credo. Prefacio Común.\nOficio: Te Deum. II Ví
+ speras de San Alfonso María de Ligorio.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-08-03@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+SUMMARY:Feria de después de Pentecostés
+DESCRIPTION:IV clase · Verde\nMisa: Sin Gloria. Sin Credo. Prefacio Com
+ ún.\nOficio: Sin Te Deum. Vísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-08-04@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:Santo Domingo\, Confesor
+DESCRIPTION:III clase · Blanco\nMisa: Gloria. Sin Credo. Prefacio Común
+ .\nOficio: Te Deum. II Vísperas de Santo Domingo\, Confesor.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-08-05@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:Dedicación de Santa María de las Nieves
+DESCRIPTION:III clase · Blanco\nMisa: Gloria. Sin Credo. Prefacio de la 
+ Santísima Virgen (Et te in festivitate).\nOficio: Te Deum. I Vísperas 
+ de Transfiguración de Nuestro Señor Jesucristo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-08-06@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:Transfiguración de Nuestro Señor Jesucristo
+DESCRIPTION:II clase · Blanco · ABS. COMPLETA\, PENITENCIA\nConmemoraci
+ ones: Santos Sixto II\, Papa\, Felicísimo y Agapito\, Mártires.\nMisa:
+  Gloria. Credo. Prefacio Común.\nOficio: Te Deum. II Vísperas de Trans
+ figuración de Nuestro Señor Jesucristo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-08-07@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:San Cayetano\, Confesor
+DESCRIPTION:III clase · Blanco\nConmemoraciones: San Donato\, Obispo y M
+ ártir.\nMisa: Gloria. Sin Credo. Prefacio Común.\nOficio: Te Deum. I V
+ ísperas de Duodécimo Domingo después de Pentecostés.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-08-08@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Duodécimo Domingo después de Pentecostés
+DESCRIPTION:II clase · Verde · PRECEPTO\nConmemoraciones: San Juan Mar
+ ía Vianney\, Confesor.\nMisa: Gloria. Credo. Prefacio de la Santísima 
+ Trinidad.\nOficio: Te Deum. II Vísperas de Duodécimo Domingo después 
+ de Pentecostés.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-08-09@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270810
+SUMMARY:Vigilia de San Lorenzo\, Mártir
+DESCRIPTION:III clase · Morado\nConmemoraciones: San Román\, Mártir.\n
+ Misa: Sin Gloria. Sin Credo. Prefacio Común.\nOficio: Sin Te Deum. II V
+ ísperas de Vigilia de San Lorenzo\, Mártir.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-08-10@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+SUMMARY:San Lorenzo\, Mártir
+DESCRIPTION:II clase · Rojo\nMisa: Gloria. Sin Credo. Prefacio Común.\n
+ Oficio: Te Deum. II Vísperas de San Lorenzo\, Mártir.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-08-11@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270812
+SUMMARY:Feria de después de Pentecostés
+DESCRIPTION:IV clase · Verde\nConmemoraciones: Santos Tiburcio y Susana\
+ , Mártires.\nMisa: Sin Gloria. Sin Credo. Prefacio Común.\nOficio: Sin
+  Te Deum. Vísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-08-12@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:Santa Clara\, Virgen
+DESCRIPTION:III clase · Blanco\nMisa: Gloria. Sin Credo. Prefacio Común
+ .\nOficio: Te Deum. II Vísperas de Santa Clara\, Virgen.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-08-13@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
+SUMMARY:Feria de después de Pentecostés
+DESCRIPTION:IV clase · Verde · ABS. COMPLETA\, PENITENCIA\nConmemoracio
+ nes: Santos Hipólito y Casiano\, Mártires.\nMisa: Sin Gloria. Sin Cred
+ o. Prefacio Común.\nOficio: Sin Te Deum. Vísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-08-14@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Vigilia de la Asunción de la Santísima Virgen María
+DESCRIPTION:II clase · Morado · AYUNO\, ABS. PARCIAL\nConmemoraciones: 
+ San Eusebio\, Confesor.\nMisa: Sin Gloria. Sin Credo. Prefacio Común.\n
+ Oficio: Sin Te Deum. I Vísperas de Asunción de la Santísima Virgen Ma
+ ría\, con conmemoración de Vigilia de la Asunción de la Santísima Vi
+ rgen María.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-08-15@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Asunción de la Santísima Virgen María
+DESCRIPTION:I clase · Blanco · PRECEPTO\nConmemoraciones: Decimotercer 
+ Domingo después de Pentecostés.\nMisa: Gloria. Credo. Prefacio de la S
+ antísima Virgen (Et te in festivitate).\nOficio: Te Deum. II Vísperas 
+ de Asunción de la Santísima Virgen María.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-08-16@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY:San Joaquín\, Padre de la Santísima Virgen María\, Confesor
+DESCRIPTION:II clase · Blanco\nMisa: Gloria. Sin Credo. Prefacio Común.
+ \nOficio: Te Deum. II Vísperas de San Joaquín\, Padre de la Santísima
+  Virgen María\, Confesor.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-08-17@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:Beato Bartolomé Díaz Laurel\, Mártir
+DESCRIPTION:III clase · Rojo\nConmemoraciones: San Jacinto\, Confesor.\n
+ Misa: Gloria. Sin Credo. Prefacio Común.\nOficio: Te Deum. II Vísperas
+  de Beato Bartolomé Díaz Laurel\, Mártir.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-08-18@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270819
+SUMMARY:Feria de después de Pentecostés
+DESCRIPTION:IV clase · Verde\nConmemoraciones: San Agapito\, Mártir.\nM
+ isa: Sin Gloria. Sin Credo. Prefacio Común.\nOficio: Sin Te Deum. Vísp
+ eras de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-08-19@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270820
+SUMMARY:San Juan Eudes\, Confesor
+DESCRIPTION:III clase · Blanco\nMisa: Gloria. Sin Credo. Prefacio Común
+ .\nOficio: Te Deum. II Vísperas de San Juan Eudes\, Confesor.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-08-20@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+SUMMARY:San Bernardo\, Abad y Doctor de la Iglesia
+DESCRIPTION:III clase · Blanco · ABS. COMPLETA\, PENITENCIA\nMisa: Glor
+ ia. Credo. Prefacio Común.\nOficio: Te Deum. II Vísperas de San Bernar
+ do\, Abad y Doctor de la Iglesia.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-08-21@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+SUMMARY:Santa Juana Francisca de Chantal\, Viuda
+DESCRIPTION:III clase · Blanco\nMisa: Gloria. Sin Credo. Prefacio Común
+ .\nOficio: Te Deum. I Vísperas de Decimocuarto Domingo después de Pent
+ ecostés.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-08-22@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+SUMMARY:Decimocuarto Domingo después de Pentecostés
+DESCRIPTION:II clase · Verde · PRECEPTO\nConmemoraciones: Inmaculado Co
+ razón de la Santísima Virgen María.\nMisa: Gloria. Credo. Prefacio de
+  la Santísima Trinidad.\nOficio: Te Deum. II Vísperas de Decimocuarto 
+ Domingo después de Pentecostés.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-08-23@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270824
+SUMMARY:San Felipe Benicio\, Confesor
+DESCRIPTION:III clase · Blanco\nMisa: Gloria. Sin Credo. Prefacio Común
+ .\nOficio: Te Deum. II Vísperas de San Felipe Benicio\, Confesor.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-08-24@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270825
+SUMMARY:San Bartolomé\, Apóstol
+DESCRIPTION:II clase · Rojo\nMisa: Gloria. Credo. Prefacio de los Apóst
+ oles.\nOficio: Te Deum. II Vísperas de San Bartolomé\, Apóstol.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-08-25@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:San Luis IX\, Rey y Confesor
+DESCRIPTION:III clase · Blanco\nMisa: Gloria. Sin Credo. Prefacio Común
+ .\nOficio: Te Deum. II Vísperas de San Luis IX\, Rey y Confesor.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-08-26@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:Feria de después de Pentecostés
+DESCRIPTION:IV clase · Verde\nConmemoraciones: San Ceferino\, Papa y Má
+ rtir.\nMisa: Sin Gloria. Sin Credo. Prefacio Común.\nOficio: Sin Te Deu
+ m. Vísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-08-27@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
+SUMMARY:San José de Calasanz\, Confesor
+DESCRIPTION:III clase · Blanco · ABS. COMPLETA\, PENITENCIA\nMisa: Glor
+ ia. Sin Credo. Prefacio Común.\nOficio: Te Deum. II Vísperas de San Jo
+ sé de Calasanz\, Confesor.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-08-28@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:San Agustín\, Obispo\, Confesor y Doctor de la Iglesia
+DESCRIPTION:III clase · Blanco\nConmemoraciones: San Hermes\, Mártir.\n
+ Misa: Gloria. Credo. Prefacio Común.\nOficio: Te Deum. I Vísperas de D
+ ecimoquinto Domingo después de Pentecostés.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-08-29@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:Decimoquinto Domingo después de Pentecostés
+DESCRIPTION:II clase · Verde · PRECEPTO\nConmemoraciones: Degollación 
+ de San Juan Bautista.\nMisa: Gloria. Credo. Prefacio de la Santísima Tr
+ inidad.\nOficio: Te Deum. I Vísperas de Santa Rosa de Lima\, Virgen\, P
+ atrona de América\, con conmemoración de Decimoquinto Domingo después
+  de Pentecostés.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-08-30@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270830
+DTEND;VALUE=DATE:20270831
+SUMMARY:Santa Rosa de Lima\, Virgen\, Patrona de América
+DESCRIPTION:I clase · Blanco\nConmemoraciones: Santos Félix y Adaucto\,
+  Mártires.\nMisa: Gloria. Credo. Prefacio Común. Misa del común de v
+ írgenes\, con los propios de Santa Rosa.\nOficio: Te Deum. II Vísperas
+  de Santa Rosa de Lima\, Virgen\, Patrona de América.\nI clase como Pat
+ rona de América.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-08-31@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:San Ramón Nonato\, Confesor
+DESCRIPTION:III clase · Blanco\nMisa: Gloria. Sin Credo. Prefacio Común
+ .\nOficio: Te Deum. II Vísperas de San Ramón Nonato\, Confesor.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-09-01@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Feria de después de Pentecostés
+DESCRIPTION:IV clase · Verde\nConmemoraciones: San Gil\, Abad\; Los Doce
+  Santos Hermanos\, Mártires.\nMisa: Sin Gloria. Sin Credo. Prefacio Com
+ ún.\nOficio: Sin Te Deum. Vísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-09-02@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+SUMMARY:San Esteban de Hungría\, Rey y Confesor
+DESCRIPTION:III clase · Blanco\nMisa: Gloria. Sin Credo. Prefacio Común
+ .\nOficio: Te Deum. II Vísperas de San Esteban de Hungría\, Rey y Conf
+ esor.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-09-03@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
+SUMMARY:San Pío X\, Papa y Confesor
+DESCRIPTION:III clase · Blanco · ABS. COMPLETA\, PENITENCIA\nMisa: Glor
+ ia. Sin Credo. Prefacio Común.\nOficio: Te Deum. II Vísperas de San P
+ ío X\, Papa y Confesor.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-09-04@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:Santa María en sábado
+DESCRIPTION:IV clase · Blanco\nMisa: Gloria. Sin Credo. Prefacio de la S
+ antísima Virgen (Et te in veneratione).\nOficio: Te Deum. I Vísperas d
+ e Decimosexto Domingo después de Pentecostés.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-09-05@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:Decimosexto Domingo después de Pentecostés
+DESCRIPTION:II clase · Verde · PRECEPTO\nConmemoraciones: San Lorenzo J
+ ustiniano\, Obispo y Confesor.\nMisa: Gloria. Credo. Prefacio de la Sant
+ ísima Trinidad.\nOficio: Te Deum. II Vísperas de Decimosexto Domingo d
+ espués de Pentecostés.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-09-06@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:Feria de después de Pentecostés
+DESCRIPTION:IV clase · Verde\nMisa: Sin Gloria. Sin Credo. Prefacio Com
+ ún.\nOficio: Sin Te Deum. Vísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-09-07@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270908
+SUMMARY:Feria de después de Pentecostés
+DESCRIPTION:IV clase · Verde\nMisa: Sin Gloria. Sin Credo. Prefacio Com
+ ún.\nOficio: Sin Te Deum. Vísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-09-08@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:Natividad de la Santísima Virgen María
+DESCRIPTION:II clase · Blanco\nConmemoraciones: San Adrián\, Mártir.\n
+ Misa: Gloria. Credo. Prefacio de la Santísima Virgen (Et te in festivit
+ ate).\nOficio: Te Deum. II Vísperas de Natividad de la Santísima Virge
+ n María.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-09-09@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270910
+SUMMARY:Feria de después de Pentecostés
+DESCRIPTION:IV clase · Verde\nConmemoraciones: San Gorgonio\, Mártir.\n
+ Misa: Sin Gloria. Sin Credo. Prefacio Común.\nOficio: Sin Te Deum. Vís
+ peras de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-09-10@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270911
+SUMMARY:San Nicolás de Tolentino\, Confesor
+DESCRIPTION:III clase · Blanco · ABS. COMPLETA\, PENITENCIA\nMisa: Glor
+ ia. Sin Credo. Prefacio Común.\nOficio: Te Deum. II Vísperas de San Ni
+ colás de Tolentino\, Confesor.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-09-11@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:Santa María en sábado
+DESCRIPTION:IV clase · Blanco\nConmemoraciones: Santos Proto y Jacinto\,
+  Mártires.\nMisa: Gloria. Sin Credo. Prefacio de la Santísima Virgen (
+ Et te in veneratione).\nOficio: Te Deum. I Vísperas de Decimoséptimo D
+ omingo después de Pentecostés.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-09-12@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:Decimoséptimo Domingo después de Pentecostés
+DESCRIPTION:II clase · Verde · PRECEPTO\nConmemoraciones: Santísimo No
+ mbre de María.\nMisa: Gloria. Credo. Prefacio de la Santísima Trinidad
+ .\nOficio: Te Deum. II Vísperas de Decimoséptimo Domingo después de P
+ entecostés.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-09-13@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270914
+SUMMARY:Feria de después de Pentecostés
+DESCRIPTION:IV clase · Verde\nMisa: Sin Gloria. Sin Credo. Prefacio Com
+ ún.\nOficio: Sin Te Deum. I Vísperas de Exaltación de la Santa Cruz.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-09-14@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270915
+SUMMARY:Exaltación de la Santa Cruz
+DESCRIPTION:II clase · Rojo\nMisa: Gloria. Credo. Prefacio de la Santa C
+ ruz.\nOficio: Te Deum. II Vísperas de Exaltación de la Santa Cruz.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-09-15@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:Los Siete Dolores de la Santísima Virgen María
+DESCRIPTION:II clase · Blanco · AYUNO\, ABS. PARCIAL\nConmemoraciones: 
+ San Nicomedes\, Mártir\; Miércoles de Témporas de septiembre.\nMisa: 
+ Gloria. Credo. Prefacio de la Santísima Virgen (Et te in festivitate).\
+ nOficio: Te Deum. II Vísperas de Los Siete Dolores de la Santísima Vir
+ gen María.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-09-16@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+SUMMARY:Santos Cornelio\, Papa\, y Cipriano\, Obispo\, Mártires
+DESCRIPTION:III clase · Rojo\nConmemoraciones: Santas Eufemia\, Lucía y
+  Geminiano\, Mártires.\nMisa: Gloria. Sin Credo. Prefacio Común.\nOfic
+ io: Te Deum. II Vísperas de Santos Cornelio\, Papa\, y Cipriano\, Obisp
+ o\, Mártires.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-09-17@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+SUMMARY:Viernes de Témporas de septiembre
+DESCRIPTION:II clase · Morado · AYUNO\, ABS. COMPLETA\, PENITENCIA\nCon
+ memoraciones: Impresión de las Llagas de San Francisco de Asís.\nMisa:
+  Sin Gloria. Sin Credo. Prefacio Común.\nOficio: Sin Te Deum. II Víspe
+ ras de Viernes de Témporas de septiembre.\nConmemoración particular co
+ nservada\; en 2027 cede al Viernes de Témporas.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-09-18@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+SUMMARY:Sábado de Témporas de septiembre
+DESCRIPTION:II clase · Morado · AYUNO\, ABS. PARCIAL\nConmemoraciones: 
+ San José de Cupertino\, Confesor.\nMisa: Sin Gloria. Sin Credo. Prefaci
+ o Común.\nOficio: Sin Te Deum. I Vísperas de Decimoctavo Domingo despu
+ és de Pentecostés\, con conmemoración de Sábado de Témporas de sept
+ iembre.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-09-19@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+SUMMARY:Decimoctavo Domingo después de Pentecostés
+DESCRIPTION:II clase · Verde · PRECEPTO\nConmemoraciones: San Jenaro\, 
+ Obispo\, y Compañeros\, Mártires.\nMisa: Gloria. Credo. Prefacio de la
+  Santísima Trinidad.\nOficio: Te Deum. II Vísperas de Decimoctavo Domi
+ ngo después de Pentecostés.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-09-20@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270921
+SUMMARY:Feria de después de Pentecostés
+DESCRIPTION:IV clase · Verde\nConmemoraciones: San Eustaquio y Compañer
+ os\, Mártires.\nMisa: Sin Gloria. Sin Credo. Prefacio Común.\nOficio: 
+ Sin Te Deum. Vísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-09-21@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270922
+SUMMARY:San Mateo\, Apóstol y Evangelista
+DESCRIPTION:II clase · Rojo\nMisa: Gloria. Credo. Prefacio de los Apóst
+ oles.\nOficio: Te Deum. II Vísperas de San Mateo\, Apóstol y Evangelis
+ ta.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-09-22@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270923
+SUMMARY:Santo Tomás de Villanueva\, Obispo y Confesor
+DESCRIPTION:III clase · Blanco\nConmemoraciones: San Mauricio y Compañe
+ ros\, Mártires.\nMisa: Gloria. Sin Credo. Prefacio Común.\nOficio: Te 
+ Deum. II Vísperas de Santo Tomás de Villanueva\, Obispo y Confesor.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-09-23@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:San Lino\, Papa y Mártir
+DESCRIPTION:III clase · Rojo\nConmemoraciones: Santa Tecla\, Virgen y M
+ ártir.\nMisa: Gloria. Sin Credo. Prefacio Común.\nOficio: Te Deum. II 
+ Vísperas de San Lino\, Papa y Mártir.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-09-24@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270925
+SUMMARY:Feria de después de Pentecostés
+DESCRIPTION:IV clase · Verde · ABS. COMPLETA\, PENITENCIA\nConmemoracio
+ nes: Nuestra Señora de la Merced.\nMisa: Sin Gloria. Sin Credo. Prefaci
+ o Común.\nOficio: Sin Te Deum. Vísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-09-25@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270926
+SUMMARY:Santa María en sábado
+DESCRIPTION:IV clase · Blanco\nMisa: Gloria. Sin Credo. Prefacio de la S
+ antísima Virgen (Et te in veneratione).\nOficio: Te Deum. I Vísperas d
+ e Decimonoveno Domingo después de Pentecostés.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-09-26@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:Decimonoveno Domingo después de Pentecostés
+DESCRIPTION:II clase · Verde · PRECEPTO\nConmemoraciones: Santos Cipria
+ no y Justina\, Mártires.\nMisa: Gloria. Credo. Prefacio de la Santísim
+ a Trinidad.\nOficio: Te Deum. II Vísperas de Decimonoveno Domingo despu
+ és de Pentecostés.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-09-27@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20270928
+SUMMARY:Santos Cosme y Damián\, Mártires
+DESCRIPTION:III clase · Rojo\nMisa: Gloria. Sin Credo. Prefacio Común.\
+ nOficio: Te Deum. II Vísperas de Santos Cosme y Damián\, Mártires.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-09-28@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20270929
+SUMMARY:San Wenceslao\, Duque y Mártir
+DESCRIPTION:III clase · Rojo\nMisa: Gloria. Sin Credo. Prefacio Común.\
+ nOficio: Te Deum. I Vísperas de Dedicación de San Miguel Arcángel.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-09-29@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20270930
+SUMMARY:Dedicación de San Miguel Arcángel
+DESCRIPTION:I clase · Blanco\nMisa: Gloria. Credo. Prefacio Común.\nOfi
+ cio: Te Deum. II Vísperas de Dedicación de San Miguel Arcángel.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-09-30@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:San Jerónimo\, Presbítero\, Confesor y Doctor de la Iglesia
+DESCRIPTION:III clase · Blanco\nMisa: Gloria. Credo. Prefacio Común.\nO
+ ficio: Te Deum. II Vísperas de San Jerónimo\, Presbítero\, Confesor y
+  Doctor de la Iglesia.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-10-01@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Feria de después de Pentecostés
+DESCRIPTION:IV clase · Verde · ABS. COMPLETA\, PENITENCIA\nConmemoracio
+ nes: San Remigio\, Obispo y Confesor.\nMisa: Sin Gloria. Sin Credo. Pref
+ acio Común.\nOficio: Sin Te Deum. Vísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-10-02@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:Santos Ángeles Custodios
+DESCRIPTION:III clase · Blanco\nMisa: Gloria. Sin Credo. Prefacio Común
+ .\nOficio: Te Deum. I Vísperas de Vigésimo Domingo después de Penteco
+ stés.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-10-03@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:Vigésimo Domingo después de Pentecostés
+DESCRIPTION:II clase · Verde · PRECEPTO\nConmemoraciones: Santa Teresa 
+ del Niño Jesús\, Virgen.\nMisa: Gloria. Credo. Prefacio de la Santísi
+ ma Trinidad.\nOficio: Te Deum. II Vísperas de Vigésimo Domingo despué
+ s de Pentecostés.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-10-04@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271005
+SUMMARY:San Francisco de Asís\, Confesor
+DESCRIPTION:III clase · Blanco\nMisa: Gloria. Sin Credo. Prefacio Común
+ .\nOficio: Te Deum. II Vísperas de San Francisco de Asís\, Confesor.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-10-05@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+SUMMARY:Feria de después de Pentecostés
+DESCRIPTION:IV clase · Verde\nConmemoraciones: San Plácido y Compañero
+ s\, Mártires.\nMisa: Sin Gloria. Sin Credo. Prefacio Común.\nOficio: S
+ in Te Deum. Vísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-10-06@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271007
+SUMMARY:San Bruno\, Confesor
+DESCRIPTION:III clase · Blanco\nMisa: Gloria. Sin Credo. Prefacio Común
+ .\nOficio: Te Deum. II Vísperas de San Bruno\, Confesor.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-10-07@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+SUMMARY:Nuestra Señora del Santísimo Rosario
+DESCRIPTION:II clase · Blanco\nConmemoraciones: San Marcos\, Papa y Conf
+ esor.\nMisa: Gloria. Credo. Prefacio de la Santísima Virgen (Et te in f
+ estivitate).\nOficio: Te Deum. II Vísperas de Nuestra Señora del Sant
+ ísimo Rosario.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-10-08@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:Santa Brígida\, Viuda
+DESCRIPTION:III clase · Blanco · ABS. COMPLETA\, PENITENCIA\nConmemorac
+ iones: Santos Sergio\, Baco\, Marcelo y Apuleyo\, Mártires.\nMisa: Glor
+ ia. Sin Credo. Prefacio Común.\nOficio: Te Deum. II Vísperas de Santa 
+ Brígida\, Viuda.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-10-09@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:San Juan Leonardi\, Confesor
+DESCRIPTION:III clase · Blanco\nConmemoraciones: Santos Dionisio\, Rúst
+ ico y Eleuterio\, Mártires.\nMisa: Gloria. Sin Credo. Prefacio Común.\
+ nOficio: Te Deum. I Vísperas de Vigésimo primer Domingo después de Pe
+ ntecostés.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-10-10@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:Vigésimo primer Domingo después de Pentecostés
+DESCRIPTION:II clase · Verde · PRECEPTO\nConmemoraciones: San Francisco
+  de Borja\, Confesor.\nMisa: Gloria. Credo. Prefacio de la Santísima Tr
+ inidad.\nOficio: Te Deum. II Vísperas de Vigésimo primer Domingo despu
+ és de Pentecostés.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-10-11@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:Maternidad de la Santísima Virgen María
+DESCRIPTION:II clase · Blanco\nMisa: Gloria. Credo. Prefacio de la Sant
+ ísima Virgen (Et te in festivitate).\nOficio: Te Deum. I Vísperas de N
+ uestra Señora del Pilar / Nuestra Señora de Zapopan\, con conmemoraci
+ ón de Maternidad de la Santísima Virgen María.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-10-12@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271013
+SUMMARY:Nuestra Señora del Pilar / Nuestra Señora de Zapopan
+DESCRIPTION:I clase · Blanco\nOPCIÓN A — TEMPLO DE NUESTRA SEÑORA DE
+ L PILAR: Nuestra Señora del Pilar\, Titular del Templo de Nuestra Seño
+ ra del Pilar\nMisa: Gloria. Credo. Prefacio de la Santísima Virgen (Et 
+ te in festivitate). Misa propia Columnam ducem (Propio de España).\nOfi
+ cio: Te Deum. II Vísperas de Nuestra Señora del Pilar / Nuestra Señor
+ a de Zapopan.\nOPCIÓN B — ARQUIDIÓCESIS DE GUADALAJARA: Nuestra Señ
+ ora de Zapopan\, Patrona de la Arquidiócesis de Guadalajara\nMisa: Glor
+ ia. Credo. Prefacio de la Santísima Virgen (Et te in festivitate). Misa
+  del Común de la B.V.M. (C11)\, con las oraciones propias si se tienen.
+ \nOficio: Te Deum. II Vísperas de Nuestra Señora del Pilar / Nuestra S
+ eñora de Zapopan.\nSe indican las dos celebraciones de I clase que corr
+ esponden este día: la titular del Templo (El Pilar) y la patrona de la 
+ Arquidiócesis (Zapopan). En cada iglesia se celebra la que le es propia
+ .
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-10-13@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271014
+SUMMARY:San Eduardo\, Rey y Confesor
+DESCRIPTION:III clase · Blanco\nMisa: Gloria. Sin Credo. Prefacio Común
+ .\nOficio: Te Deum. II Vísperas de San Eduardo\, Rey y Confesor.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-10-14@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:San Calixto I\, Papa y Mártir
+DESCRIPTION:III clase · Rojo\nMisa: Gloria. Sin Credo. Prefacio Común.\
+ nOficio: Te Deum. II Vísperas de San Calixto I\, Papa y Mártir.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-10-15@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:Santa Teresa de Jesús\, Virgen
+DESCRIPTION:III clase · Blanco · ABS. COMPLETA\, PENITENCIA\nMisa: Glor
+ ia. Sin Credo. Prefacio Común.\nOficio: Te Deum. II Vísperas de Santa 
+ Teresa de Jesús\, Virgen.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-10-16@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+SUMMARY:Santa Eduviges\, Viuda
+DESCRIPTION:III clase · Blanco\nMisa: Gloria. Sin Credo. Prefacio Común
+ .\nOficio: Te Deum. I Vísperas de Vigésimo segundo Domingo después de
+  Pentecostés.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-10-17@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271017
+DTEND;VALUE=DATE:20271018
+SUMMARY:Vigésimo segundo Domingo después de Pentecostés
+DESCRIPTION:II clase · Verde · PRECEPTO\nConmemoraciones: Santa Margari
+ ta María Alacoque\, Virgen.\nMisa: Gloria. Credo. Prefacio de la Santí
+ sima Trinidad.\nOficio: Te Deum. II Vísperas de Vigésimo segundo Domin
+ go después de Pentecostés.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-10-18@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+SUMMARY:San Lucas\, Evangelista
+DESCRIPTION:II clase · Rojo\nMisa: Gloria. Credo. Prefacio de los Apóst
+ oles.\nOficio: Te Deum. II Vísperas de San Lucas\, Evangelista.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-10-19@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271020
+SUMMARY:San Pedro de Alcántara\, Confesor
+DESCRIPTION:III clase · Blanco\nMisa: Gloria. Sin Credo. Prefacio Común
+ .\nOficio: Te Deum. II Vísperas de San Pedro de Alcántara\, Confesor.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-10-20@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:San Juan Cancio\, Confesor
+DESCRIPTION:III clase · Blanco\nMisa: Gloria. Sin Credo. Prefacio Común
+ .\nOficio: Te Deum. II Vísperas de San Juan Cancio\, Confesor.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-10-21@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271022
+SUMMARY:Santa Úrsula y Compañeras\, Mártires
+DESCRIPTION:III clase · Rojo\nConmemoraciones: San Hilarión\, Abad.\nMi
+ sa: Gloria. Sin Credo. Prefacio Común.\nOficio: Te Deum. I Vísperas de
+  Dedicación de la Catedral de Guadalajara.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-10-22@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:Dedicación de la Catedral de Guadalajara
+DESCRIPTION:II clase · Blanco · ABS. COMPLETA\, PENITENCIA\nMisa: Glori
+ a. Credo. Prefacio Común. Misa del Común de la Dedicación de una igle
+ sia (C8).\nOficio: Te Deum. II Vísperas de Dedicación de la Catedral d
+ e Guadalajara.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-10-23@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271024
+SUMMARY:San Antonio María Claret\, Obispo y Confesor
+DESCRIPTION:III clase · Blanco\nMisa: Gloria. Sin Credo. Prefacio Común
+ .\nOficio: Te Deum. I Vísperas de Vigésimo tercer Domingo después de 
+ Pentecostés.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-10-24@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+SUMMARY:Vigésimo tercer Domingo después de Pentecostés
+DESCRIPTION:II clase · Verde · PRECEPTO\nConmemoraciones: San Rafael Ar
+ cángel.\nMisa: Gloria. Credo. Prefacio de la Santísima Trinidad.\nOfic
+ io: Te Deum. II Vísperas de Vigésimo tercer Domingo después de Pentec
+ ostés.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-10-25@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271026
+SUMMARY:Feria de después de Pentecostés
+DESCRIPTION:IV clase · Verde\nConmemoraciones: Santos Crisanto y Daría\
+ , Mártires.\nMisa: Sin Gloria. Sin Credo. Prefacio Común.\nOficio: Sin
+  Te Deum. Vísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-10-26@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271027
+SUMMARY:Feria de después de Pentecostés
+DESCRIPTION:IV clase · Verde\nConmemoraciones: San Evaristo\, Papa y Má
+ rtir.\nMisa: Sin Gloria. Sin Credo. Prefacio Común.\nOficio: Sin Te Deu
+ m. Vísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-10-27@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+SUMMARY:Feria de después de Pentecostés
+DESCRIPTION:IV clase · Verde\nMisa: Sin Gloria. Sin Credo. Prefacio Com
+ ún.\nOficio: Sin Te Deum. Vísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-10-28@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:Santos Simón y Judas\, Apóstoles
+DESCRIPTION:II clase · Rojo\nMisa: Gloria. Credo. Prefacio de los Apóst
+ oles.\nOficio: Te Deum. II Vísperas de Santos Simón y Judas\, Apóstol
+ es.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-10-29@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:Feria de después de Pentecostés
+DESCRIPTION:IV clase · Verde · ABS. COMPLETA\, PENITENCIA\nMisa: Sin Gl
+ oria. Sin Credo. Prefacio Común.\nOficio: Sin Te Deum. I Vísperas de D
+ edicación del Templo de Nuestra Señora del Pilar.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-10-30@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:Dedicación del Templo de Nuestra Señora del Pilar
+DESCRIPTION:I clase · Blanco\nMisa: Gloria. Credo. Prefacio Común. Misa
+  Terribilis del Común de la Dedicación de una iglesia.\nOficio: Te Deu
+ m. I Vísperas de Nuestro Señor Jesucristo Rey\, con conmemoración de 
+ Dedicación del Templo de Nuestra Señora del Pilar.\nFiesta patronal de
+  la FSSP. I clase. Oficio y Misa del Común de la Dedicación (C8).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-10-31@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:Nuestro Señor Jesucristo Rey
+DESCRIPTION:I clase · Blanco · PRECEPTO\nMisa: Gloria. Credo. Prefacio 
+ de Cristo Rey.\nOficio: Te Deum. II Vísperas de Nuestro Señor Jesucris
+ to Rey\, con conmemoración de Fiesta de Todos los Santos (I Vísperas).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-11-01@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Fiesta de Todos los Santos
+DESCRIPTION:I clase · Blanco · PRECEPTO\nMisa: Gloria. Credo. Prefacio 
+ Común.\nOficio: Te Deum. II Vísperas de Todos los Santos. El Oficio de
+  Difuntos comienza en Maitines del día 2 (sin I Vísperas de Difuntos).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-11-02@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY:Conmemoración de Todos los Fieles Difuntos
+DESCRIPTION:I clase · Negro\nMisa: Sin Gloria. Sin Credo. Prefacio de Di
+ funtos.\nOficio: Sin Te Deum. Vísperas de Difuntos.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-11-03@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+SUMMARY:Feria de después de Pentecostés
+DESCRIPTION:IV clase · Verde\nMisa: Sin Gloria. Sin Credo. Prefacio Com
+ ún.\nOficio: Sin Te Deum. Vísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-11-04@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:San Carlos Borromeo\, Obispo y Confesor
+DESCRIPTION:III clase · Blanco\nConmemoraciones: Santos Vidal y Agrícol
+ a\, Mártires.\nMisa: Gloria. Sin Credo. Prefacio Común.\nOficio: Te De
+ um. II Vísperas de San Carlos Borromeo\, Obispo y Confesor.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-11-05@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271106
+SUMMARY:Feria de después de Pentecostés
+DESCRIPTION:IV clase · Verde · ABS. COMPLETA\, PENITENCIA\nMisa: Sin Gl
+ oria. Sin Credo. Prefacio Común.\nOficio: Sin Te Deum. Vísperas de la 
+ feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-11-06@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+SUMMARY:Santa María en sábado
+DESCRIPTION:IV clase · Blanco\nMisa: Gloria. Sin Credo. Prefacio de la S
+ antísima Virgen (Et te in veneratione).\nOficio: Te Deum. I Vísperas d
+ e Vigésimo quinto Domingo después de Pentecostés (Quinto Domingo desp
+ ués de Epifanía.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-11-07@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:Vigésimo quinto Domingo después de Pentecostés (Quinto Domingo
+  después de Epifanía\, reasumido)
+DESCRIPTION:II clase · Verde · PRECEPTO\nMisa: Gloria. Credo. Prefacio 
+ de la Santísima Trinidad.\nOficio: Te Deum. II Vísperas de Vigésimo q
+ uinto Domingo después de Pentecostés (Quinto Domingo después de Epifa
+ nía.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-11-08@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271109
+SUMMARY:Feria de después de Pentecostés
+DESCRIPTION:IV clase · Verde\nConmemoraciones: Los Cuatro Santos Coronad
+ os\, Mártires.\nMisa: Sin Gloria. Sin Credo. Prefacio Común.\nOficio: 
+ Sin Te Deum. I Vísperas de Dedicación de la Basílica de Letrán.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-11-09@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+SUMMARY:Dedicación de la Basílica de Letrán
+DESCRIPTION:II clase · Blanco\nConmemoraciones: San Teodoro\, Mártir.\n
+ Misa: Gloria. Credo. Prefacio Común.\nOficio: Te Deum. II Vísperas de 
+ Dedicación de la Basílica de Letrán.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-11-10@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+SUMMARY:San Andrés Avelino\, Confesor
+DESCRIPTION:III clase · Blanco\nConmemoraciones: Santos Trifón\, Respic
+ io y Ninfa\, Mártires.\nMisa: Gloria. Sin Credo. Prefacio Común.\nOfic
+ io: Te Deum. II Vísperas de San Andrés Avelino\, Confesor.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-11-11@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:San Martín de Tours\, Obispo y Confesor
+DESCRIPTION:III clase · Blanco\nConmemoraciones: San Menas\, Mártir.\nM
+ isa: Gloria. Sin Credo. Prefacio Común.\nOficio: Te Deum. II Vísperas 
+ de San Martín de Tours\, Obispo y Confesor.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-11-12@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+SUMMARY:San Martín I\, Papa y Mártir
+DESCRIPTION:III clase · Rojo · ABS. COMPLETA\, PENITENCIA\nMisa: Gloria
+ . Sin Credo. Prefacio Común.\nOficio: Te Deum. II Vísperas de San Mart
+ ín I\, Papa y Mártir.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-11-13@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271113
+DTEND;VALUE=DATE:20271114
+SUMMARY:San Diego de Alcalá\, Confesor
+DESCRIPTION:III clase · Blanco\nMisa: Gloria. Sin Credo. Prefacio Común
+ .\nOficio: Te Deum. I Vísperas de Vigésimo sexto Domingo después de P
+ entecostés (Sexto Domingo después de Epifanía.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-11-14@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:Vigésimo sexto Domingo después de Pentecostés (Sexto Domingo d
+ espués de Epifanía\, reasumido)
+DESCRIPTION:II clase · Verde · PRECEPTO\nConmemoraciones: San Josafat\,
+  Obispo y Mártir.\nMisa: Gloria. Credo. Prefacio de la Santísima Trini
+ dad.\nOficio: Te Deum. II Vísperas de Vigésimo sexto Domingo después 
+ de Pentecostés (Sexto Domingo después de Epifanía.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-11-15@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+SUMMARY:San Alberto Magno\, Obispo\, Confesor y Doctor de la Iglesia
+DESCRIPTION:III clase · Blanco\nMisa: Gloria. Credo. Prefacio Común.\nO
+ ficio: Te Deum. II Vísperas de San Alberto Magno\, Obispo\, Confesor y 
+ Doctor de la Iglesia.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-11-16@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271117
+SUMMARY:Santa Gertrudis\, Virgen
+DESCRIPTION:III clase · Blanco\nMisa: Gloria. Sin Credo. Prefacio Común
+ .\nOficio: Te Deum. II Vísperas de Santa Gertrudis\, Virgen.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-11-17@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+SUMMARY:San Gregorio Taumaturgo\, Obispo y Confesor
+DESCRIPTION:III clase · Blanco\nMisa: Gloria. Sin Credo. Prefacio Común
+ .\nOficio: Te Deum. II Vísperas de San Gregorio Taumaturgo\, Obispo y C
+ onfesor.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-11-18@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
+SUMMARY:Dedicación de las Basílicas de San Pedro y San Pablo\, Apóstol
+ es
+DESCRIPTION:III clase · Blanco\nMisa: Gloria. Sin Credo. Prefacio Común
+ .\nOficio: Te Deum. II Vísperas de Dedicación de las Basílicas de San
+  Pedro y San Pablo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-11-19@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271119
+DTEND;VALUE=DATE:20271120
+SUMMARY:Santa Isabel de Hungría\, Viuda
+DESCRIPTION:III clase · Blanco · ABS. COMPLETA\, PENITENCIA\nConmemorac
+ iones: San Ponciano\, Papa y Mártir.\nMisa: Gloria. Sin Credo. Prefacio
+  Común.\nOficio: Te Deum. II Vísperas de Santa Isabel de Hungría\, Vi
+ uda.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-11-20@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
+SUMMARY:San Félix de Valois\, Confesor
+DESCRIPTION:III clase · Blanco\nMisa: Gloria. Sin Credo. Prefacio Común
+ .\nOficio: Te Deum. I Vísperas de Vigésimo séptimo y último Domingo 
+ después de Pentecostés.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-11-21@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
+SUMMARY:Vigésimo séptimo y último Domingo después de Pentecostés
+DESCRIPTION:II clase · Verde · PRECEPTO\nConmemoraciones: Presentación
+  de la Santísima Virgen María.\nMisa: Gloria. Credo. Prefacio de la Sa
+ ntísima Trinidad.\nOficio: Te Deum. II Vísperas de Vigésimo séptimo 
+ y último Domingo después de Pentecostés.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-11-22@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
+SUMMARY:Santa Cecilia\, Virgen y Mártir
+DESCRIPTION:III clase · Rojo\nMisa: Gloria. Sin Credo. Prefacio Común.\
+ nOficio: Te Deum. II Vísperas de Santa Cecilia\, Virgen y Mártir.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-11-23@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
+SUMMARY:San Clemente I\, Papa y Mártir
+DESCRIPTION:III clase · Rojo\nConmemoraciones: Santa Felicidad\, Mártir
+ .\nMisa: Gloria. Sin Credo. Prefacio Común.\nOficio: Te Deum. II Víspe
+ ras de San Clemente I\, Papa y Mártir.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-11-24@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
+SUMMARY:San Juan de la Cruz\, Confesor y Doctor de la Iglesia
+DESCRIPTION:III clase · Blanco\nConmemoraciones: San Crisógono\, Márti
+ r.\nMisa: Gloria. Credo. Prefacio Común.\nOficio: Te Deum. II Vísperas
+  de San Juan de la Cruz\, Confesor y Doctor de la Iglesia.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-11-25@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:Santa Catalina de Alejandría\, Virgen y Mártir
+DESCRIPTION:III clase · Rojo\nMisa: Gloria. Sin Credo. Prefacio Común.\
+ nOficio: Te Deum. II Vísperas de Santa Catalina de Alejandría\, Virgen
+  y Mártir.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-11-26@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
+SUMMARY:San Silvestre\, Abad
+DESCRIPTION:III clase · Blanco · ABS. COMPLETA\, PENITENCIA\nConmemorac
+ iones: San Pedro de Alejandría\, Obispo y Mártir.\nMisa: Gloria. Sin C
+ redo. Prefacio Común.\nOficio: Te Deum. II Vísperas de San Silvestre\,
+  Abad.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-11-27@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271128
+SUMMARY:Santa María en sábado
+DESCRIPTION:IV clase · Blanco\nMisa: Gloria. Sin Credo. Prefacio de la S
+ antísima Virgen (Et te in veneratione).\nOficio: Te Deum. I Vísperas d
+ e Primer Domingo de Adviento.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-11-28@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
+SUMMARY:Primer Domingo de Adviento
+DESCRIPTION:I clase · Morado · PRECEPTO\nMisa: Sin Gloria. Credo. Prefa
+ cio Común.\nOficio: Sin Te Deum. II Vísperas de Primer Domingo de Advi
+ ento.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-11-29@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271130
+SUMMARY:Feria de Adviento
+DESCRIPTION:III clase · Morado\nConmemoraciones: San Saturnino\, Mártir
+ .\nMisa: Sin Gloria. Sin Credo. Prefacio Común.\nOficio: Sin Te Deum. V
+ ísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-11-30@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:San Andrés\, Apóstol
+DESCRIPTION:II clase · Rojo\nConmemoraciones: Feria de Adviento.\nMisa: 
+ Gloria. Credo. Prefacio de los Apóstoles.\nOficio: Te Deum. II Víspera
+ s de San Andrés\, Apóstol.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-12-01@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Feria de Adviento
+DESCRIPTION:III clase · Morado\nMisa: Sin Gloria. Sin Credo. Prefacio Co
+ mún.\nOficio: Sin Te Deum. Vísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-12-02@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
+SUMMARY:Santa Bibiana\, Virgen y Mártir
+DESCRIPTION:III clase · Rojo\nConmemoraciones: Feria de Adviento.\nMisa:
+  Gloria. Sin Credo. Prefacio Común.\nOficio: Te Deum. II Vísperas de S
+ anta Bibiana\, Virgen y Mártir.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-12-03@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271204
+SUMMARY:San Francisco Javier\, Confesor
+DESCRIPTION:III clase · Blanco · ABS. COMPLETA\, PENITENCIA\nConmemorac
+ iones: Feria de Adviento.\nMisa: Gloria. Sin Credo. Prefacio Común.\nOf
+ icio: Te Deum. II Vísperas de San Francisco Javier\, Confesor.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-12-04@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271204
+DTEND;VALUE=DATE:20271205
+SUMMARY:San Pedro Crisólogo\, Obispo\, Confesor y Doctor de la Iglesia
+DESCRIPTION:III clase · Blanco\nConmemoraciones: Santa Bárbara\, Virgen
+  y Mártir\; Feria de Adviento.\nMisa: Gloria. Credo. Prefacio Común.\n
+ Oficio: Te Deum. I Vísperas de Segundo Domingo de Adviento.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-12-05@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
+SUMMARY:Segundo Domingo de Adviento
+DESCRIPTION:I clase · Morado · PRECEPTO\nMisa: Sin Gloria. Credo. Prefa
+ cio Común.\nOficio: Sin Te Deum. II Vísperas de Segundo Domingo de Adv
+ iento.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-12-06@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
+SUMMARY:San Nicolás\, Obispo y Confesor
+DESCRIPTION:III clase · Blanco\nConmemoraciones: Feria de Adviento.\nMis
+ a: Gloria. Sin Credo. Prefacio Común.\nOficio: Te Deum. II Vísperas de
+  San Nicolás\, Obispo y Confesor.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-12-07@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:San Ambrosio\, Obispo\, Confesor y Doctor de la Iglesia
+DESCRIPTION:III clase · Blanco\nConmemoraciones: Feria de Adviento.\nMis
+ a: Gloria. Credo. Prefacio Común.\nOficio: Te Deum. I Vísperas de La I
+ nmaculada Concepción de la Santísima Virgen María.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-12-08@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+SUMMARY:La Inmaculada Concepción de la Santísima Virgen María
+DESCRIPTION:I clase · Blanco · PRECEPTO\nConmemoraciones: Feria de Advi
+ ento.\nMisa: Gloria. Credo. Prefacio de la Santísima Virgen (Et te in C
+ onceptione immaculata).\nOficio: Te Deum. II Vísperas de La Inmaculada 
+ Concepción de la Santísima Virgen María.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-12-09@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+SUMMARY:Feria de Adviento
+DESCRIPTION:III clase · Morado\nMisa: Sin Gloria. Sin Credo. Prefacio Co
+ mún.\nOficio: Sin Te Deum. Vísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-12-10@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
+SUMMARY:Feria de Adviento
+DESCRIPTION:III clase · Morado · ABS. COMPLETA\, PENITENCIA\nConmemorac
+ iones: San Melquíades\, Papa y Mártir.\nMisa: Sin Gloria. Sin Credo. P
+ refacio Común.\nOficio: Sin Te Deum. Vísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-12-11@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271212
+SUMMARY:San Dámaso I\, Papa y Confesor
+DESCRIPTION:III clase · Blanco\nConmemoraciones: Feria de Adviento.\nMis
+ a: Gloria. Sin Credo. Prefacio Común.\nOficio: Te Deum. I Vísperas de 
+ Tercer Domingo de Adviento — Gaudete.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-12-12@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271212
+DTEND;VALUE=DATE:20271213
+SUMMARY:Tercer Domingo de Adviento — Gaudete
+DESCRIPTION:I clase · Rosa · PRECEPTO\nMisa: Sin Gloria. Credo. Prefaci
+ o Común.\nOficio: Sin Te Deum. II Vísperas de Tercer Domingo de Advien
+ to — Gaudete\, con conmemoración de Nuestra Señora de Guadalupe (I V
+ ísperas).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-12-13@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
+SUMMARY:Nuestra Señora de Guadalupe (trasladada del 12 de diciembre)
+DESCRIPTION:I clase · Blanco\nConmemoraciones: Feria de Adviento.\nMisa:
+  Gloria. Credo. Prefacio de la Santísima Virgen (Et te in festivitate).
+  Misa de Nuestra Señora de Guadalupe (propios mexicanos / C11).\nOficio
+ : Te Deum. II Vísperas de Nuestra Señora de Guadalupe.\nI clase (Méxi
+ co). Trasladada del III Domingo de Adviento (Gaudete). Santa Lucía se o
+ mite este año.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-12-14@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
+SUMMARY:Feria de Adviento
+DESCRIPTION:III clase · Morado\nMisa: Sin Gloria. Sin Credo. Prefacio Co
+ mún.\nOficio: Sin Te Deum. Vísperas de la feria.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-12-15@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Miércoles de Témporas de Adviento
+DESCRIPTION:II clase · Morado · AYUNO\, ABS. PARCIAL\nMisa: Sin Gloria.
+  Sin Credo. Prefacio Común.\nOficio: Sin Te Deum. II Vísperas de Miér
+ coles de Témporas de Adviento.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-12-16@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+SUMMARY:San Eusebio\, Obispo y Mártir
+DESCRIPTION:III clase · Rojo\nConmemoraciones: Feria de Adviento.\nMisa:
+  Gloria. Sin Credo. Prefacio Común.\nOficio: Te Deum. II Vísperas de S
+ an Eusebio\, Obispo y Mártir.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-12-17@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:Viernes de Témporas de Adviento
+DESCRIPTION:II clase · Morado · AYUNO\, ABS. COMPLETA\, PENITENCIA\nMis
+ a: Sin Gloria. Sin Credo. Prefacio Común.\nOficio: Sin Te Deum. II Vís
+ peras de Viernes de Témporas de Adviento.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-12-18@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
+SUMMARY:Sábado de Témporas de Adviento
+DESCRIPTION:II clase · Morado · AYUNO\, ABS. PARCIAL\nConmemoraciones: 
+ Expectación del Parto de la Santísima Virgen María.\nMisa: Sin Gloria
+ . Sin Credo. Prefacio Común.\nOficio: Sin Te Deum. I Vísperas de Cuart
+ o Domingo de Adviento\, con conmemoración de Sábado de Témporas de Ad
+ viento.\nConmemoración en Laudes\; el Oficio del día es el Sábado de 
+ Témporas de Adviento.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-12-19@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271219
+DTEND;VALUE=DATE:20271220
+SUMMARY:Cuarto Domingo de Adviento
+DESCRIPTION:I clase · Morado · PRECEPTO\nMisa: Sin Gloria. Credo. Prefa
+ cio Común.\nOficio: Sin Te Deum. II Vísperas de Cuarto Domingo de Advi
+ ento.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-12-20@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271221
+SUMMARY:Feria de Adviento (feria mayor)
+DESCRIPTION:II clase · Morado\nMisa: Sin Gloria. Sin Credo. Prefacio Com
+ ún.\nOficio: Sin Te Deum. II Vísperas de Feria de Adviento (feria mayo
+ r).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-12-21@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
+SUMMARY:Santo Tomás\, Apóstol
+DESCRIPTION:II clase · Rojo\nConmemoraciones: Feria de Adviento (feria m
+ ayor).\nMisa: Gloria. Credo. Prefacio de los Apóstoles.\nOficio: Te Deu
+ m. II Vísperas de Santo Tomás\, Apóstol.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-12-22@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+SUMMARY:Feria de Adviento (feria mayor)
+DESCRIPTION:II clase · Morado\nMisa: Sin Gloria. Sin Credo. Prefacio Com
+ ún.\nOficio: Sin Te Deum. II Vísperas de Feria de Adviento (feria mayo
+ r).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-12-23@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Feria de Adviento (feria mayor)
+DESCRIPTION:II clase · Morado\nMisa: Sin Gloria. Sin Credo. Prefacio Com
+ ún.\nOficio: Sin Te Deum. I Vísperas de Vigilia de la Natividad de Nue
+ stro Señor Jesucristo\, con conmemoración de Feria de Adviento (feria 
+ mayor).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-12-24@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Vigilia de la Natividad de Nuestro Señor Jesucristo
+DESCRIPTION:I clase · Morado · AYUNO\, ABS. COMPLETA\, PENITENCIA\nMisa
+ : Sin Gloria. Sin Credo. Prefacio Común.\nOficio: Sin Te Deum. I Víspe
+ ras de La Natividad de Nuestro Señor Jesucristo\, con conmemoración de
+  Vigilia de la Natividad de Nuestro Señor Jesucristo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-12-25@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:La Natividad de Nuestro Señor Jesucristo
+DESCRIPTION:I clase · Blanco · PRECEPTO\nMisa: Gloria. Credo. Prefacio 
+ de Navidad.\nOficio: Te Deum. II Vísperas de La Natividad de Nuestro Se
+ ñor Jesucristo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-12-26@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:San Esteban\, Protomártir
+DESCRIPTION:II clase · Rojo · PRECEPTO\nMisa: Gloria. Credo. Prefacio d
+ e Navidad.\nOficio: Te Deum. II Vísperas de San Esteban\, Protomártir.
+ \nCae en domingo. El Domingo dentro de la Octava de Navidad se celebra e
+ l 30 de diciembre.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-12-27@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:San Juan\, Apóstol y Evangelista
+DESCRIPTION:II clase · Blanco\nMisa: Gloria. Credo. Prefacio de Navidad.
+ \nOficio: Te Deum. II Vísperas de San Juan\, Apóstol y Evangelista.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-12-28@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:Los Santos Inocentes\, Mártires
+DESCRIPTION:II clase · Rojo\nMisa: Gloria. Sin Credo. Prefacio de Navida
+ d.\nOficio: Te Deum. II Vísperas de Los Santos Inocentes\, Mártires.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-12-29@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271229
+DTEND;VALUE=DATE:20271230
+SUMMARY:Quinto día de la Octava de Navidad
+DESCRIPTION:II clase · Blanco\nConmemoraciones: Santo Tomás Becket\, Ob
+ ispo y Mártir.\nMisa: Gloria. Credo. Prefacio de Navidad.\nOficio: Te D
+ eum. I Vísperas de Domingo dentro de la Octava de Navidad\, con conmemo
+ ración de Quinto día de la Octava de Navidad.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-12-30@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271230
+DTEND;VALUE=DATE:20271231
+SUMMARY:Domingo dentro de la Octava de Navidad
+DESCRIPTION:II clase · Blanco\nMisa: Gloria. Credo. Prefacio de Navidad.
+ \nOficio: Te Deum. II Vísperas de Domingo dentro de la Octava de Navida
+ d.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ordo-2027-12-31@superhancpetram
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Séptimo día de la Octava de Navidad
+DESCRIPTION:II clase · Blanco · ABS. COMPLETA\, PENITENCIA\nConmemoraci
+ ones: San Silvestre I\, Papa y Confesor.\nMisa: Gloria. Credo. Prefacio 
+ de Navidad.\nOficio: Te Deum. II Vísperas de Séptimo día de la Octava
+  de Navidad.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

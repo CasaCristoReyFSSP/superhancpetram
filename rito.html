@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rito — Super Hanc Petram</title>
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;0,700;1,500&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body class="pagina-rito">
+
+<header class="encabezado">
+  <div class="contenedor">
+    <a class="logo" href="index.html"><img src="assets/shp-logo.png" alt="Super Hanc Petram — Difusión, FSSP en Guadalajara"></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menú</button>
+    <nav class="nav" id="nav">
+      <a href="ordo.html">Ordo</a>
+      <a href="index.html#biblioteca">Biblioteca</a>
+      <a href="lecturas.html">Lecturas</a>
+      <a href="liturgia.html" aria-current="page">Liturgia</a>
+      <a href="videos.html">Videos</a>
+      <a href="noticias.html">Noticias</a>
+    </nav>
+  </div>
+</header>
+
+<main class="rito-main">
+  <div class="contenedor">
+    <a class="volver" href="liturgia.html#folletos">← Recursos litúrgicos</a>
+    <div class="rito-cab">
+      <p class="sobretitulo" id="ritoSeccion"></p>
+      <h1 id="ritoLa"></h1>
+      <p class="rito-es" id="ritoEs"></p>
+      <p class="rito-borrador" id="ritoBorrador" hidden>Borrador: texto pendiente de cotejo con la edición típica del Rituale Romanum y de revisión sacerdotal.</p>
+    </div>
+    <div class="rito-controles">
+      <div class="chips" role="group" aria-label="Idioma">
+        <button class="chip" data-modo="ambos" aria-pressed="true">Latín y español</button>
+        <button class="chip" data-modo="la" aria-pressed="false">Solo latín</button>
+        <button class="chip" data-modo="es" aria-pressed="false">Solo español</button>
+      </div>
+      <button class="chip" id="imprimir">Imprimir</button>
+    </div>
+    <div class="rito-texto modo-ambos" id="ritoTexto"></div>
+    <p class="rito-fuente" id="ritoFuente"></p>
+  </div>
+</main>
+
+<footer class="pie">
+  <div class="contenedor">
+    <a class="logo" href="index.html"><img src="assets/shp-logo.png" alt="Super Hanc Petram"></a>
+    <div class="pie-enlaces"><a href="donar.html">Donar</a><a href="liturgia.html">Recursos litúrgicos</a><a href="ordo.html">Ordo 2027</a><span>Contacto: difusion@fssp.mx</span></div>
+    <div>© <span id="anio"></span> FSSP en Guadalajara · Departamento de Difusión</div>
+  </div>
+</footer>
+
+<script src="comun.js"></script>
+<script src="liturgicos.js"></script>
+<script>
+(function () {
+  var esc = window.SHP_esc;
+  function html(t) {
+    return esc(t).split("\n").map(function (l) {
+      return l.replace(/^(V\.|R\.)\s*/, '<span class="vr">$1</span> ').replace(/^(Oremus\.|Oremos\.)$/, '<em>$1</em>');
+    }).join("<br>");
+  }
+  function cargar() {
+    var id = decodeURIComponent((location.hash || "").slice(1));
+    var r = (window.SHP_RITOS || {})[id];
+    if (!r) { document.getElementById("ritoLa").textContent = "Rito no encontrado"; document.getElementById("ritoTexto").innerHTML = ""; return; }
+    document.title = r.titulo_es + " — Super Hanc Petram";
+    document.getElementById("ritoSeccion").textContent = "Rituale Romanum · " + r.seccion;
+    document.getElementById("ritoLa").textContent = r.titulo_la;
+    document.getElementById("ritoEs").textContent = r.titulo_es;
+    document.getElementById("ritoBorrador").hidden = !r.borrador;
+    document.getElementById("ritoFuente").textContent = r.fuente ? "Texto latino: " + r.fuente + ". Traducción: Super Hanc Petram, FSSP en Guadalajara." : "";
+    document.getElementById("ritoTexto").innerHTML = r.partes.map(function (p) {
+      return '<div class="par ' + p.tipo + '"><div class="col la" lang="la">' + html(p.la || "") + '</div><div class="col es">' + html(p.es || "") + '</div></div>';
+    }).join("");
+  }
+  Array.prototype.forEach.call(document.querySelectorAll("[data-modo]"), function (b) {
+    b.addEventListener("click", function () {
+      document.getElementById("ritoTexto").className = "rito-texto modo-" + b.getAttribute("data-modo");
+      Array.prototype.forEach.call(document.querySelectorAll("[data-modo]"), function (x) { x.setAttribute("aria-pressed", x === b); });
+    });
+  });
+  document.getElementById("imprimir").addEventListener("click", function () { try { window.print(); } catch (e) {} });
+  window.addEventListener("hashchange", cargar);
+  cargar();
+})();
+</script>
+</body>
+</html>

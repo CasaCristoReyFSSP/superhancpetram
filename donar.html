@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Donar — Super Hanc Petram</title>
+<meta name="description" content="Sostén Super Hanc Petram, biblioteca de formación de la FSSP en Guadalajara, con un donativo único o mensual.">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;0,700;1,500&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<header class="encabezado">
+  <div class="contenedor">
+    <a class="logo" href="index.html"><img src="assets/shp-logo.png" alt="Super Hanc Petram — Difusión, FSSP en Guadalajara"></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menú</button>
+    <nav class="nav" id="nav">
+      <a href="ordo.html">Ordo</a>
+      <a href="index.html#biblioteca">Biblioteca</a>
+      <a href="lecturas.html">Lecturas</a>
+      <a href="liturgia.html">Liturgia</a>
+      <a href="videos.html">Videos</a>
+      <a href="noticias.html">Noticias</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="portada portada-guia">
+    <img class="esquina si" src="assets/ornamento-esquina.png" alt="">
+    <img class="esquina sd" src="assets/ornamento-esquina.png" alt="">
+    <img class="esquina ii" src="assets/ornamento-esquina.png" alt="">
+    <img class="esquina id" src="assets/ornamento-esquina.png" alt="">
+    <div class="contenedor">
+      <p class="sobretitulo">Donativos</p>
+      <h1 id="dTitulo"></h1>
+      <p class="intro" id="dTexto"></p>
+    </div>
+  </section>
+
+  <section class="seccion">
+    <div class="contenedor don-grid">
+      <div class="don-caja destacada">
+        <h2>Donativo mensual</h2>
+        <p>Un apoyo constante es lo que más nos ayuda a planear. Puedes cancelarlo cuando quieras.</p>
+        <div class="don-montos" id="mensuales"></div>
+        <p class="don-portal" id="portal"></p>
+      </div>
+      <div class="don-caja">
+        <h2>Donativo único</h2>
+        <p>Elige tú el monto en la página segura de pago.</p>
+        <div id="unica"></div>
+        <p class="don-otras" id="otras"></p>
+      </div>
+    </div>
+    <div class="contenedor">
+      <p class="don-seguro">Los pagos se procesan en Stripe, con tarjeta de crédito o débito, Apple Pay o Google Pay. Super Hanc Petram no guarda los datos de tu tarjeta.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="pie">
+  <div class="contenedor">
+    <a class="logo" href="index.html"><img src="assets/shp-logo.png" alt="Super Hanc Petram"></a>
+    <div class="pie-enlaces"><a href="ordo.html">Ordo 2027</a><a href="ahora.html">Rezar ahora</a><a href="donar.html">Donar</a><span>Contacto: difusion@fssp.mx</span></div>
+    <div>© <span id="anio"></span> FSSP en Guadalajara · Departamento de Difusión</div>
+  </div>
+</footer>
+
+<script src="comun.js"></script>
+<script src="donaciones-config.js"></script>
+<script>
+(function () {
+  var D = window.SHP_DONACIONES, esc = window.SHP_esc;
+  document.getElementById("dTitulo").textContent = D.titulo;
+  document.getElementById("dTexto").textContent = D.texto;
+  function btn(enlace, html, clase) {
+    return enlace
+      ? '<a class="' + clase + '" href="' + esc(enlace) + '" target="_blank" rel="noopener">' + html + '</a>'
+      : '<span class="' + clase + ' inactivo">' + html + '<small>Próximamente</small></span>';
+  }
+  document.getElementById("mensuales").innerHTML = D.mensuales.map(function (m) {
+    return btn(m.enlace, '<strong>' + esc(m.monto) + '</strong><span>' + esc(D.moneda) + ' ' + esc(m.nota) + '</span>', "don-monto" + (m.destacado ? " fav" : ""));
+  }).join("");
+  document.getElementById("unica").innerHTML = btn(D.unica, "Donar ahora", "boton dorado don-unica");
+  document.getElementById("portal").innerHTML = D.portal ? '¿Ya donas cada mes? <a href="' + esc(D.portal) + '" target="_blank" rel="noopener">Cambia tu tarjeta o cancela tu donativo</a>.' : "";
+  document.getElementById("otras").textContent = D.otrasFormas || "";
+})();
+</script>
+</body>
+</html>
